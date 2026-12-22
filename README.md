@@ -24,13 +24,20 @@ For example, the [Google Cloud trial](https://shmidtqq65.github.io/ai-pass/#clou
 
 Download the [source ZIP](https://github.com/shmidtqq65/ai-pass/archive/refs/heads/main.zip), extract it and open `index.html`. Keep the assets folder and scripts beside it. There are no packages or API keys to install.
 
-## Check or update an offer
+## How updates work
 
-The date above the headline is the last manual review. Expired offers with a known deadline are removed from the interactive list. The Markdown directory is a dated snapshot.
+[Daily checks](https://github.com/shmidtqq65/ai-pass/actions/workflows/daily.yml) run at 06:17 UTC, after pushes to main and on manual runs. The site shows the last scan date. About shows the last full review of the curated list. The [check report](data/checks.json) identifies blocked requests, sign-in pages and possible changes.
 
-1. Check the US terms and the official enrollment route. Note the requirements, billing conditions and any fixed end date.
-2. Update `offers.js`. Change the catalog review date only after rechecking the entire list.
-3. With Node.js 20 or newer, run `node directory.cjs` and `node --test tests/catalog.test.cjs`.
-4. Check the mobile and desktop views. Include a primary source with any change. Never include your application details, billing information or account credentials in a public issue.
+- The scanner checks each curated provider page, selected terms and the signup link. It can miss changes. A sign-in page does not confirm eligibility.
+- Clear, supported offers from the [GitHub Student Developer Pack](https://education.github.com/pack) are grouped by benefit. They update from the partner list. After a failed fetch, cached partner data lasts up to 14 days.
+- The scanner reads five official news sources for additional leads. A headline alone goes to the review list. New terms and enrollment links outside the supported formats require source review.
+- Dated offers disappear after the listed deadline in New York. The US Google student deadline can change when the other required terms still match. If both provider links return 404 or 410 across checks at least two days apart, the listing is held for review. A failed scan or build leaves the last deployment online.
+
+## Contribute a change
+
+1. Check the official US terms and enrollment path. Record eligibility, billing, limits and any deadline. Never post account or billing details in a public issue.
+2. Update [the curated list](data/catalog.json) and [expected terms](data/signals.json). Change the full review date only after rechecking the whole curated list. Include official sources and the provider’s original brand asset. Review new provider domains in both the fetcher and the tests.
+3. Use Python 3.11+ and Node.js 20+. Run `python3 -B -m unittest discover -s tests`, `python3 -B scripts/refresh.py`, `node directory.cjs` and `node --test tests/*.test.cjs`. The scan needs internet access. Generated files include `offers.js`, `DIRECTORY.md` and `data/checks.json`.
+4. Check the mobile and desktop views. The deployment workflow publishes the tested site files only.
 
 Built by [@shmidtqq](https://x.com/shmidtqq). An independent directory. [Provider marks and credits](assets/CREDITS.md).

@@ -271,12 +271,13 @@ function initialize() {
     byId('type').value = 'all'
     active = anchor
   }
-  byId('updated').textContent = 'Checked ' + dateLabel(catalog.checked)
+  byId('updated').textContent = 'Last scan ' + dateLabel(catalog.lastScan || catalog.checked)
+  byId('review').textContent = 'The last full review of the curated offers was on ' + dateLabel(catalog.checked) + '. Daily scans check program links and selected terms. They can miss changes.'
   const old = Date.parse(today) - Date.parse(catalog.checked) > 30 * 86400000
   const expired = active && !liveOffers().some(o => o.id === active)
   if (old || expired) {
     byId('warning').hidden = false
-    byId('warning').textContent = expired ? 'That offer has passed its listed deadline. Other programs are below.' : 'This directory was checked over 30 days ago. Verify current availability with each provider.'
+    byId('warning').textContent = expired ? 'That offer has passed its listed deadline. Other programs are below.' : 'The last full review was over 30 days ago. Verify availability with each provider.'
   }
   for (const [key,label] of Object.entries({'':'All', ...catalog.profiles})) {
     const btn = button(label, 'profile', () => {

@@ -1,0 +1,81 @@
+{
+  "claude": [
+    "6 months of (?:free )?claude ultra",
+    "100 or more pull requests",
+    "20 or more unique",
+    "prior plan"
+  ],
+  "chatgpt": [
+    "(?:6|six) months of chatgpt pro",
+    "maintainers",
+    "codex"
+  ],
+  "gemini": [
+    "12.month period",
+    "18 years",
+    "payment",
+    "student",
+    "offer expires and must be redeemed by",
+    "subscription price"
+  ],
+  "copilot-pro": [
+    "copilot pro",
+    "teacher",
+    "maintain",
+    "free"
+  ],
+  "teachers": [
+    "june 2028",
+    "teachers",
+    "k.12"
+  ],
+  "copilot-student": [
+    "copilot student",
+    "student",
+    "free"
+  ],
+  "azure-student": [
+    "\\$100|100 usd|usd100",
+    "12 months",
+    "full.time"
+  ],
+  "research": [
+    "1,?000",
+    "credits",
+    "research"
+  ],
+  "copilot": [
+    "2,000",
+    "completion",
+    "free"
+  ],
+  "gemini-api": [
+    "free tier",
+    "gemini api"
+  ],
+  "aws-free": [
+    "\\$100",
+    "\\$200",
+    "6 months|six months"
+  ],
+  "cloud-trial": [
+    "\\$300",
+    "90 days",
+    "gemini api"
+  ],
+  "aws-activate": [
+    "\\$1,?000|1,?000 usd",
+    "founders",
+    "activate"
+  ],
+  "cloud-startups": [
+    "350,?000|350k",
+    "20%",
+    "gemini"
+  ],
+  "microsoft": [
+    "series c",
+    "privately held",
+    "azure"
+  ]
+}

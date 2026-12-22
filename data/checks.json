@@ -1,0 +1,108 @@
+{
+  "discovery": {
+    "AWS": "ok",
+    "Anthropic": "ok",
+    "Education": "ok",
+    "GitHub": "ok",
+    "Google": "ok",
+    "OpenAI": "ok"
+  },
+  "lastRun": "2026-12-22",
+  "leads": [],
+  "pack": {
+    "cambercloud": [
+      "plan",
+      "Camber",
+      "Camber offers free access while you’re enrolled."
+    ],
+    "heroku": [
+      "credit",
+      "Heroku",
+      "Heroku offers $13 per month for 24 months."
+    ],
+    "mongodb": [
+      "credit",
+      "MongoDB",
+      "MongoDB offers $50 in credits."
+    ]
+  },
+  "packChecked": "2026-12-22",
+  "programs": {
+    "aws-activate": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "aws-free": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "azure-student": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "chatgpt": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "claude": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "cloud-startups": {
+      "application": "unavailable",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "cloud-trial": {
+      "application": "sign-in",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "copilot": {
+      "application": "sign-in",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "copilot-pro": {
+      "application": "sign-in",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "copilot-student": {
+      "application": "sign-in",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "gemini": {
+      "application": "unavailable",
+      "deadline": "2026-12-31",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "gemini-api": {
+      "application": "unavailable",
+      "source": "unavailable",
+      "terms": "unreadable"
+    },
+    "microsoft": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "research": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "teachers": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    }
+  }
+}

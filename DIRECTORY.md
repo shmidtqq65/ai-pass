@@ -1,12 +1,14 @@
 # AI Pass directory
 
-US offers checked 2026-12-22. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
+US offers · Last automated scan 2026-12-22 · Last full review of curated offers 2026-12-22. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
 
-These are published terms as of the check date. This text snapshot includes dated offers even after their deadlines. Confirm the current offer and price with the provider before signing up.
+Scans check selected terms and may miss changes. This snapshot can include offers that expired after the scan. Confirm availability and price with the provider before signing up.
 
 ## Claude Ultra
 
 **6 months free** · Open-source contributors and maintainers · Application
+
+A prior paid plan resumes unless you cancel.
 
 You can apply without a popular repo of your own. One route is 100 merged pull requests in repositories you don’t own over the past 12 months. A project you maintain can also qualify through 20 distinct outside contributors with merged pull requests over that period.
 
@@ -19,6 +21,8 @@ After six months, a previous subscription resumes at its earlier price unless ca
 ## ChatGPT Pro with Codex
 
 **6 months free** · Maintainers of active open-source projects · Application
+
+Selected maintainers only. Project impact matters.
 
 OpenAI looks for widely used or important projects and ongoing maintenance. Some accepted maintainers also receive API credits for project work.
 
@@ -34,6 +38,8 @@ The offer covers six months. Review the redemption email for the end date and an
 
 **Redeem by 2026-12-31.**
 
+Payment method required. Renews at the monthly price.
+
 Use a personal Google Account and verify current enrollment with SheerID. Google excludes family group members, supervised accounts and some third-party or bundled plans.
 
 Check the plan and price at checkout. Redeem by December 31, 2026. A prior 2025 student trial can still be eligible if it has expired.
@@ -45,6 +51,8 @@ Google requires a qualifying payment method. At the end of the offer you general
 ## GitHub Copilot Pro
 
 **Free while eligible** · Verified teachers and qualifying maintainers · Account check
+
+GitHub checks your eligibility each month.
 
 Use a verified teacher account on GitHub Education or an account maintaining a popular open-source repository. GitHub determines which repositories qualify.
 
@@ -58,6 +66,8 @@ If you see only a paid checkout or trial, leave it and check your benefits. The 
 
 **Free through June 2028** · US K-12 teachers, staff and school leaders · School verification
 
+Requires an accredited school or district.
+
 Employees of accredited US K-12 schools and districts can verify their role. University enrollment alone does not qualify.
 
 Sign in with your school email. Your district may already manage a workspace. Check for an invitation or a join option before creating a new one.
@@ -69,6 +79,8 @@ The verified educator workspace is free through June 2028. OpenAI may change pri
 ## GitHub Copilot Student
 
 **Free while verified** · Students approved by GitHub Education · Student verification
+
+Activation can take several days after approval.
 
 Apply using a GitHub personal account and evidence of current enrollment. Once verified, choose the Copilot benefit under your education settings.
 
@@ -82,6 +94,8 @@ A paid checkout is a different offer. If that is all you see, wait for the benef
 
 **$100 in credits** · Full-time college students age 18 or older · Student verification
 
+Use within 12 months. No credit card needed.
+
 You need full-time enrollment at an accredited two- or four-year college that awards degrees. An online course on its own does not count.
 
 Use your school email to verify. One Azure for Students subscription is allowed per eligible customer. Check which services accept the credit.
@@ -93,6 +107,8 @@ The offer does not require a credit card. The $100 is for eligible Azure service
 ## OpenAI Researcher Access
 
 **Up to $1,000 in API credits** · Researchers studying responsible AI and its impact · Application
+
+Applications are reviewed quarterly.
 
 Propose research on how AI is deployed, its risks or its effects on society. The research question, relevance and applicant’s affiliation are reviewed.
 
@@ -106,6 +122,8 @@ US grants expire one year after issue. The credits apply to API use. Your ChatGP
 
 **2,000 completions a month** · Individual developers with a GitHub account · Free tier
 
+Limited usage. No credit card needed.
+
 Start with an individual account. The monthly completion allowance is for coding suggestions. Other features have their own limits.
 
 Sign in to GitHub and select Copilot Free. Check for an education or maintainer benefit if you have one.
@@ -117,6 +135,8 @@ No credit card is required for Free. Check which plan you selected before accept
 ## Gemini API
 
 **Free API tier** · Developers prototyping in Google AI Studio · Usage limits
+
+Only selected models. Free usage has data terms.
 
 Start with a personal Google account and a free project. Some projects require verification. Model availability and quotas can change.
 
@@ -130,6 +150,8 @@ Free quotas vary by model. Linking a billing account and upgrading changes how u
 
 **Up to $200 in credits** · New AWS customers building a first project · New customers
 
+$100 at signup. Earn the rest through activities.
+
 New customers get $100 in credits upfront and can earn up to $100 more by completing eligible tasks. Only selected services are included in the Free Plan.
 
 Choose the Free Plan at signup. AWS may request a payment method for identity verification. Keep a copy of anything you need before the plan ends.
@@ -141,6 +163,8 @@ The Free Plan lasts up to six months or until the credits run out. The account c
 ## Google Cloud Free Trial
 
 **$300 for 90 days** · New cloud users building supporting infrastructure · New customers
+
+Excludes the Gemini API in AI Studio.
 
 You must be new to the trial and have no history of paid use of Google Cloud, Maps Platform or Firebase. A valid payment method is required.
 
@@ -154,6 +178,8 @@ The trial ends when the credit runs out or 90 days pass. After a paid upgrade, c
 
 **$1,000 to start for founders** · Self-funded or provider-backed startups · Application
 
+Requires an AWS Paid Tier account.
+
 For a startup founded in the last 10 years, before Series B. You must be new to Activate credits or requesting more than your previous award. Self-funded startups can apply for $1,000 and selected teams may reach $5,000 over time.
 
 Have a company profile, AWS account and Builder ID ready. For the Portfolio route, get an Org ID from your Activate Provider. Approved Portfolio grants can reach $200,000.
@@ -165,6 +191,8 @@ These are usage credits on a paid account. Costs outside the grant, including un
 ## Google Cloud for AI Startups
 
 **Up to $350,000 over 2 years** · Venture-backed AI startups building with Gemini · Application
+
+Year two covers only 20% of eligible usage.
 
 This route targets AI startups founded within five years, with a pre-seed or seed round in that period or a Series A round within 12 months. Google expects Gemini to be central to the product. Prior Google Cloud credits cannot exceed $5,000.
 
@@ -178,6 +206,8 @@ The AI-first tier can cover 100% of eligible year-one spend up to $250,000. In y
 
 **Up to $150,000 over time** · Founders building their own software product · Application
 
+Credit increases depend on verified progress.
+
 For privately held, for-profit companies that own their software, are based where Azure operates and have not raised Series C or received over $350,000 in free Azure credits. Agencies, consultancies, schools, government bodies and crypto miners are excluded.
 
 On Microsoft’s page, choose Get started now and sign in. Have your LinkedIn profile, business email and company details ready. Add a referral code if your investor is part of Microsoft’s network. Initial approval does not grant the full amount.
@@ -185,3 +215,31 @@ On Microsoft’s page, choose Get started now and sign in. Have your LinkedIn pr
 Available credit depends on eligibility, milestones and Azure usage. Check the balance and expiration in your portal. Paid usage beyond your credits may cost extra.
 
 [Open Microsoft for Startups](https://www.microsoft.com/en-us/startups) · [Official terms](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application)
+
+## GitHub Education · AI
+
+**Free AI tools · Camber** · Students verified by GitHub Education · Student verification
+
+Each partner sets its own limits and redemption terms.
+
+Apply for the Pack with proof of enrollment. Camber offers free access while you’re enrolled.
+
+Open your education benefits, find the partner by name, and follow its redemption link. Confirm availability for your account.
+
+Check each partner’s expiration, payment method and renewal terms before activating. Credits cover eligible usage only.
+
+[Open education benefits](https://github.com/settings/education/benefits) · [Official terms](https://education.github.com/pack)
+
+## GitHub Education · Cloud
+
+**Cloud credits · Heroku, MongoDB** · Students verified by GitHub Education · Student verification
+
+Each partner sets its own limits and redemption terms.
+
+Apply for the Pack with proof of enrollment. Heroku offers $13 per month for 24 months. MongoDB offers $50 in credits.
+
+Open your education benefits, find the partner by name, and follow its redemption link. Confirm availability for your account.
+
+Check each partner’s expiration, payment method and renewal terms before activating. Credits cover eligible usage only.
+
+[Open education benefits](https://github.com/settings/education/benefits) · [Official terms](https://education.github.com/pack)
