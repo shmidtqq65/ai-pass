@@ -136,7 +136,7 @@ No credit card is required for Free. Check which plan you selected before accept
 
 **Free API tier** · Developers prototyping in Google AI Studio · Usage limits
 
-Terms may have changed. Check the provider before applying.
+Only selected models. Free usage has data terms.
 
 Start with a personal Google account and a free project. Some projects require verification. Model availability and quotas can change.
 

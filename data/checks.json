@@ -87,7 +87,7 @@
     "gemini-api": {
       "application": "sign-in",
       "source": "ok",
-      "terms": "review"
+      "terms": "matched"
     },
     "microsoft": {
       "application": "ok",

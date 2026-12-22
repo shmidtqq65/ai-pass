@@ -197,7 +197,7 @@ const catalog = {
       "benefit": "Free API tier",
       "access": "Usage limits",
       "audience": "Developers prototyping in Google AI Studio",
-      "catch": "Terms may have changed. Check the provider before applying.",
+      "catch": "Only selected models. Free usage has data terms.",
       "detail": "Start with a personal Google account and a free project. Some projects require verification. Model availability and quotas can change.",
       "prepare": "Choose a model with a free tier. Use non-sensitive test material. Review Google’s data terms before sending anything private.",
       "billing": "Free quotas vary by model. Linking a billing account and upgrading changes how usage is billed.",
