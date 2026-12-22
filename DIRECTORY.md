@@ -144,7 +144,7 @@ Choose a model with a free tier. Use non-sensitive test material. Review Google�
 
 Free quotas vary by model. Linking a billing account and upgrading changes how usage is billed.
 
-[Open AI Studio](https://aistudio.google.com/apikey) · [Official terms](https://ai.google.dev/gemini-api/docs/billing) · [Program details](https://ai.google.dev/gemini-api/docs/pricing)
+[Open AI Studio](https://aistudio.google.com/apikey) · [Official terms](https://ai.google.dev/gemini-api/docs/pricing) · [Program details](https://ai.google.dev/gemini-api/docs/billing)
 
 ## AWS Free Plan
 
