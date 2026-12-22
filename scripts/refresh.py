@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 PACK = "https://education.github.com/pack"
 BENEFITS = "https://github.com/settings/education/benefits"
+DOCUMENTS = {"https://ai.google.dev/gemini-api/docs/pricing": "https://aistudio.google.com/docs/pricing.md"}
 FEEDS = {
     "OpenAI": "https://openai.com/news/rss.xml",
     "Google": "https://blog.google/technology/ai/rss/",
@@ -59,7 +60,9 @@ def fetch(url):
         return "unexpected destination", ""
     for attempt in range(2):
         try:
-            request = Request(url, headers={"User-Agent": "AI-Pass/1.0 (+https://github.com/shmidtqq65/ai-pass)",
+            # Google serves the interactive page as an app shell. Its official
+            # Markdown mirror contains the actual price table without JavaScript.
+            request = Request(DOCUMENTS.get(url, url), headers={"User-Agent": "AI-Pass/1.0 (+https://github.com/shmidtqq65/ai-pass)",
                                             "Accept-Language": "en-US,en;q=0.8"})
             with build_opener(SafeRedirect()).open(request, timeout=14) as res:
                 if res.headers.get_content_maintype() not in ("text", "application"):
