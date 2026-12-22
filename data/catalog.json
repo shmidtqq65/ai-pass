@@ -201,8 +201,8 @@
       "prepare": "Choose a model with a free tier. Use non-sensitive test material. Review Google’s data terms before sending anything private.",
       "billing": "Free quotas vary by model. Linking a billing account and upgrading changes how usage is billed.",
       "apply": "https://aistudio.google.com/apikey",
-      "source": "https://ai.google.dev/gemini-api/docs/billing",
-      "info": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "info": "https://ai.google.dev/gemini-api/docs/billing",
       "action": "Open AI Studio"
     },
     {
