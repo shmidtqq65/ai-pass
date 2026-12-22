@@ -1,0 +1,11 @@
+# Provider marks
+
+These files identify the services listed in AI Pass. Each provider owns its marks. The files are copied without visual edits from the following official sources. No affiliation or endorsement is implied.
+
+- [openai.png](https://help.openai.com/apple-touch-icon.png)
+- [gemini.svg](https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg)
+- [google-cloud.svg](https://docs.cloud.google.com/static/site-assets/images/cloud.svg)
+- [aws.png](https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png)
+- [microsoft.ico](https://azure.microsoft.com/favicon.ico?v2)
+- [github.png](https://github.githubassets.com/favicons/favicon.png)
+- [claude.svg](https://www.anthropic.com/press-kit)

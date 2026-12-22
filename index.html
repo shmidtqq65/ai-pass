@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>AI Pass · Free AI plans and credits</title>
+  <meta name="description" content="Find US offers for AI subscriptions, developer tools and cloud credits. See who qualifies, what renews and where to apply.">
+  <meta property="og:title" content="AI Pass · Free AI plans and credits">
+  <meta property="og:description" content="Pick your profile. Check the fine print. Apply directly with the provider.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://shmidtqq65.github.io/ai-pass/preview.png">
+  <meta property="og:image:alt" content="The Open source filter shows Claude Ultra, ChatGPT Pro with Codex and GitHub Copilot Pro, each with its own requirements.">
+  <meta property="og:url" content="https://shmidtqq65.github.io/ai-pass/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@shmidtqq">
+  <link rel="icon" href="assets/pass.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="offers.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#matches">Skip to offers</a>
+  <header class="frame bar">
+    <a class="brand" href="./index.html" aria-label="AI Pass home"><img src="assets/pass.svg" width="39" height="29" alt="">AI Pass</a>
+    <div class="top">
+      <button id="about">About</button>
+      <button class="bookmark" id="favorites" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"/></svg>Saved <span id="savedNumber">0</span></button>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="intro" aria-labelledby="heading">
+      <p class="meta">U.S. programs <span>·</span> <span id="updated"></span></p>
+      <h1 id="heading">Find free AI plans and credits<span>.</span></h1>
+      <p class="lede">Pick the profiles that fit you. Check the terms before you apply.</p>
+      <div role="group" aria-label="Filter by profile" class="profiles" id="profiles"></div>
+    </section>
+    <noscript>Enable JavaScript to filter offers or open <a href="DIRECTORY.md">the text directory</a> for every link.</noscript>
+    <p id="warning" hidden></p>
+    <section id="matches" aria-labelledby="count" tabindex="-1">
+      <div class="tools">
+        <h2 id="count" aria-live="polite">Programs</h2>
+        <div class="actions">
+          <label><span class="sr">Benefit type</span>
+            <select id="type">
+              <option value="all">All benefits</option>
+              <option value="plan">Plans &amp; free tiers</option>
+              <option value="credit">Credits</option>
+            </select>
+          </label>
+          <button id="share">Copy link</button>
+          <button id="export" hidden>Save list</button>
+        </div>
+      </div>
+      <div id="rows"><p class="hint">If offers don’t load, open the <a href="DIRECTORY.md">text directory</a>.</p></div>
+      <div class="empty" id="empty" hidden>
+        <h3 id="emptyHead"></h3><p id="emptyCopy"></p>
+        <button id="reset">Show all offers</button>
+      </div>
+    </section>
+    <p class="hint" id="scope">Open a program to see requirements, billing details and the application link. Only the provider can approve you.</p>
+  </main>
+  <footer class="frame">
+    <div>By <a href="https://x.com/shmidtqq" rel="noopener noreferrer" target="_blank">@shmidtqq</a> · Independent directory</div>
+    <a rel="noopener noreferrer" href="https://github.com/shmidtqq65/ai-pass" target="_blank">View source</a>
+  </footer>
+  <dialog id="info" aria-labelledby="infoTitle">
+    <h2 id="infoTitle">How AI Pass works</h2>
+    <p>AI Pass is an independent US directory. Choose multiple profiles to see programs for any of them. Add <b>No affiliation</b> for options that don’t require student, employee or contributor status.</p>
+    <p>Your selection is a starting point. Each provider makes the final decision. Review the current terms, usage limits and price before agreeing to anything. Cloud credits cover eligible usage and can leave part of the bill to you.</p>
+    <p>Saved offers stay in this browser when local storage is available. You can download your list as a text file. Shared filter links include your chosen profiles. The site has no forms for personal details, analytics scripts or affiliate links.</p>
+    <p>AI Pass uses GitHub Pages. A provider’s own terms and privacy practices apply when you follow its link.</p>
+    <button class="primary" data-close>Close</button>
+  </dialog>
+  <dialog id="manual" aria-labelledby="copyTitle">
+    <h2 id="copyTitle">Copy this link</h2>
+    <p>Use your device’s Copy command on the selected link.</p>
+    <input id="url" aria-label="Link to share" readonly>
+    <button class="primary" data-close>Close</button>
+  </dialog>
+  <div id="status" role="status" aria-atomic="true"></div>
+</body>
+</html>
