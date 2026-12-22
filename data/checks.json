@@ -54,7 +54,7 @@
       "terms": "matched"
     },
     "cloud-startups": {
-      "application": "unavailable",
+      "application": "sign-in",
       "source": "ok",
       "terms": "matched"
     },
@@ -79,15 +79,15 @@
       "terms": "matched"
     },
     "gemini": {
-      "application": "unavailable",
+      "application": "sign-in",
       "deadline": "2026-12-31",
       "source": "ok",
       "terms": "matched"
     },
     "gemini-api": {
-      "application": "unavailable",
-      "source": "unavailable",
-      "terms": "unreadable"
+      "application": "sign-in",
+      "source": "ok",
+      "terms": "review"
     },
     "microsoft": {
       "application": "ok",
