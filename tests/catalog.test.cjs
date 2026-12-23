@@ -25,11 +25,13 @@ test('each program has one addressable ID and a complete application record', ()
 
 test('links lead to providers or approved application hosts over HTTPS', () => {
   const domains = ['claude.com','openai.com','chatgpt.com','openai.smapply.org','google.com','gemini.google','google.dev','github.com','microsoft.com','amazon.com']
+  const exactHosts = new Set(['blog.google', 'www.cloudflare.com', 'blog.cloudflare.com',
+    'developers.cloudflare.com', 'dash.cloudflare.com', 'vercel.com'])
   for (const o of offers) {
     for (const link of [o.source,o.apply,...(o.info ? [o.info] : [])]) {
       const url = new URL(link)
       assert.equal(url.protocol, 'https:')
-      assert(domains.some(d => url.hostname === d || url.hostname.endsWith('.' + d)), url.host)
+      assert(exactHosts.has(url.hostname) || domains.some(d => url.hostname === d || url.hostname.endsWith('.' + d)), url.host)
       assert(!url.username && !url.password)
     }
   }

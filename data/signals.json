@@ -3,7 +3,9 @@
     "6 months of (?:free )?claude ultra",
     "100 or more pull requests",
     "20 or more unique",
-    "prior plan"
+    "prior plan",
+    "criticality score of 0\\.4",
+    "200,?000 or more combined monthly"
   ],
   "chatgpt": [
     "(?:6|six) months of chatgpt pro",
@@ -22,26 +24,68 @@
     "copilot pro",
     "teacher",
     "maintain",
-    "free"
+    "free",
+    "every month"
+  ],
+  "cloudflare-oss": [
+    "recurring annual credits",
+    "recognized oss licen[cs]e",
+    "non.profit",
+    "project alexandria"
   ],
   "teachers": [
     "june 2028",
     "teachers",
     "k.12"
   ],
+  "chatgpt-military": [
+    "past 12 months",
+    "next 12 months",
+    "id\\.me",
+    "free year of chatgpt plus",
+    "automatically renews"
+  ],
   "copilot-student": [
     "copilot student",
     "student",
-    "free"
+    "free",
+    "every month"
+  ],
+  "codex-student": [
+    "\\$100 in credits",
+    "degree.granting universities",
+    "united states",
+    "sheerid",
+    "2,?500 credits",
+    "12 months",
+    "purchase to claim"
   ],
   "azure-student": [
     "\\$100|100 usd|usd100",
     "12 months",
-    "full.time"
+    "full.time",
+    "18 or older",
+    "will be disabled"
+  ],
+  "cloud-teaching": [
+    "\\$100 usd",
+    "up to \\$50 usd",
+    "faculty member",
+    "credit card",
+    "vms that are running will be stopped"
   ],
   "research": [
     "1,?000",
-    "credits",
+    "12 months",
+    "active affiliation",
+    "nonprofits",
+    "research"
+  ],
+  "cloud-research": [
+    "up to \\$5,?000 usd",
+    "phd student",
+    "up to \\$1,?000 usd",
+    "365 days",
     "research"
   ],
   "copilot": [
@@ -54,29 +98,68 @@
     "gemini developer api pricing",
     "limited access to certain models"
   ],
+  "cloud-starter": [
+    "up to 10 (?:full.stack )?apps",
+    "starter tier",
+    "paid google cloud billing account",
+    "google workspace",
+    "continue with free url"
+  ],
+  "workers-ai": [
+    "workers free",
+    "10,?000 neurons per day",
+    "00:00 utc",
+    "\\$0\\.011 per 1,?000 neurons",
+    "paid billing method"
+  ],
+  "vercel-gateway": [
+    "\\$5/month",
+    "free tier",
+    "first ai gateway request",
+    "subset of models",
+    "monthly free credit no longer applies"
+  ],
   "aws-free": [
     "\\$100",
     "\\$200",
-    "6 months|six months"
+    "6 months|six months",
+    "90 days",
+    "suspends your account"
   ],
   "cloud-trial": [
     "\\$300",
     "90 days",
-    "gemini api"
+    "gemini api",
+    "november 16, 2026",
+    "antigravity"
   ],
   "aws-activate": [
     "\\$1,?000|1,?000 usd",
     "founders",
+    "paid tier plan",
+    "200,?000 usd",
     "activate"
   ],
   "cloud-startups": [
     "350,?000|350k",
     "20%",
-    "gemini"
+    "gemini",
+    "250,?000",
+    "third.party models are billed"
   ],
   "microsoft": [
     "series c",
     "privately held",
-    "azure"
+    "azure",
+    "150,?000",
+    "automatically converts to pay.as.you.go"
+  ],
+  "cloudflare-startups": [
+    "\\$350,?000",
+    "\\$10k",
+    "one year",
+    "workers ai: not covered",
+    "payment method",
+    "affiliated partner"
   ]
 }

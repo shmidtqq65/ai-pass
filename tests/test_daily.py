@@ -28,6 +28,17 @@ class DailyChecks(TestCase):
         self.assertEqual(set(rules), {entry["id"] for entry in base["offers"]})
         for row in base["offers"]:
             self.assertTrue(trusted(row["apply"]) and trusted(row["source"]))
+            if "info" in row:
+                self.assertTrue(trusted(row["info"]))
+
+    def test_new_provider_links_require_exact_hosts(self):
+        for host in ("blog.cloudflare.com", "www.cloudflare.com", "dash.cloudflare.com",
+                     "developers.cloudflare.com", "vercel.com"):
+            self.assertTrue(trusted("https://" + host + "/"))
+            self.assertFalse(trusted("https://other." + host + "/"))
+            self.assertFalse(trusted("https://" + host + ".example.org/"))
+        for host in ("user.vercel.app", "project.pages.dev", "user.workers.dev", "other.cloudflare.com"):
+            self.assertFalse(trusted("https://" + host + "/"))
 
     def test_reject_unsafe_destinations_and_injected_text(self):
         for link in ("file:///etc/hosts", "http://github.com", "https://github.com.evil.example",

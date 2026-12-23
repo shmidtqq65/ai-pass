@@ -7,7 +7,7 @@
     "Google": "ok",
     "OpenAI": "ok"
   },
-  "lastRun": "2026-12-22",
+  "lastRun": "2026-12-23",
   "leads": [],
   "pack": {
     "cambercloud": [
@@ -26,7 +26,7 @@
       "MongoDB offers $50 in credits."
     ]
   },
-  "packChecked": "2026-12-22",
+  "packChecked": "2026-12-23",
   "programs": {
     "aws-activate": {
       "application": "ok",
@@ -48,8 +48,23 @@
       "source": "ok",
       "terms": "matched"
     },
+    "chatgpt-military": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
     "claude": {
       "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "cloud-research": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "cloud-starter": {
+      "application": "sign-in",
       "source": "ok",
       "terms": "matched"
     },
@@ -58,8 +73,28 @@
       "source": "ok",
       "terms": "matched"
     },
+    "cloud-teaching": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
     "cloud-trial": {
       "application": "sign-in",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "cloudflare-oss": {
+      "application": "403",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "cloudflare-startups": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "codex-student": {
+      "application": "ok",
       "source": "ok",
       "terms": "matched"
     },
@@ -100,6 +135,16 @@
       "terms": "matched"
     },
     "teachers": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "vercel-gateway": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "workers-ai": {
       "application": "ok",
       "source": "ok",
       "terms": "matched"

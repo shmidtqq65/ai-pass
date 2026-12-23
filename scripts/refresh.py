@@ -28,6 +28,8 @@ ALLOWED = ("github.com", "github.blog", "openai.com", "openai.smapply.org",
            "blog.google", "claude.com", "claude.ai", "anthropic.com", "amazon.com",
            "microsoft.com", "microsoftonline.com", "azure.com", "live.com",
            "aws.com", "aws.amazon.com", "signin.aws", "awsstatic.com")
+EXACT_HOSTS = {"blog.cloudflare.com", "www.cloudflare.com", "developers.cloudflare.com",
+               "dash.cloudflare.com", "vercel.com"}
 SEARCH = re.compile(r"free (?:access|tier|plan|trial)|(?:free|api|cloud) credits?|"
                     r"\b(?:for (?:students|educators|teachers|nonprofits|startups|open source)"
                     r"|student (?:plan|offer)|grants?|scholarships?|researcher access)\b", re.I)
@@ -43,7 +45,8 @@ def trusted(url):
         p = urlsplit(url)
         return bool(p.scheme == "https" and not p.username and not p.password
                     and p.port in (None, 443) and p.hostname
-                    and any(p.hostname == x or p.hostname.endswith("." + x) for x in ALLOWED))
+                    and (p.hostname in EXACT_HOSTS or
+                         any(p.hostname == x or p.hostname.endswith("." + x) for x in ALLOWED)))
     except ValueError:
         return False
 

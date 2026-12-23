@@ -1,6 +1,6 @@
 # AI Pass directory
 
-US offers · Last automated scan 2026-12-22 · Last full review of curated offers 2026-12-22. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
+US offers · Last automated scan 2026-12-23 · Last full review of curated offers 2026-12-23. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
 
 Scans check selected terms and may miss changes. This snapshot can include offers that expired after the scan. Confirm availability and price with the provider before signing up.
 
@@ -12,7 +12,7 @@ A prior paid plan resumes unless you cancel.
 
 You can apply without a popular repo of your own. One route is 100 merged pull requests in repositories you don’t own over the past 12 months. A project you maintain can also qualify through 20 distinct outside contributors with merged pull requests over that period.
 
-Other routes include a package with 500 dependent repos, 100 dependent packages or 200,000 monthly downloads, a recognized core role or critical infrastructure. Link to evidence. Anthropic reviews applications and also considers exceptions.
+Other paths include a package with 500 dependent repos, 100 dependent packages or 200,000 monthly downloads, a recognized core role or a repo with an OpenSSF criticality score of at least 0.4. Link to evidence. Anthropic also considers exceptions.
 
 After six months, a previous subscription resumes at its earlier price unless canceled. Otherwise you return to Free.
 
@@ -28,9 +28,9 @@ OpenAI looks for widely used or important projects and ongoing maintenance. Some
 
 Have your project URL, your role, examples of reviews or releases, and a short explanation of who depends on the project ready.
 
-The offer covers six months. Review the redemption email for the end date and any changes to your existing plan.
+OpenAI advertises six months of Pro. Benefits and timing can vary. Check your award for the redemption deadline, included services and what happens to your current plan.
 
-[Apply with OpenAI](https://openai.com/form/codex-for-oss/) · [Official terms](https://developers.openai.com/community/codex-for-oss)
+[Apply with OpenAI](https://openai.com/form/codex-for-oss/) · [Official terms](https://developers.openai.com/community/codex-for-oss) · [Program details](https://developers.openai.com/codex/codex-for-oss-terms)
 
 ## Google AI Pro
 
@@ -42,11 +42,11 @@ Payment method required. Renews at the monthly price.
 
 Use a personal Google Account and verify current enrollment with SheerID. Google excludes family group members, supervised accounts and some third-party or bundled plans.
 
-Check the plan and price at checkout. Redeem by December 31, 2026. A prior 2025 student trial can still be eligible if it has expired.
+Start with your personal account at Google One. Confirm the US 12-month trial and the renewal price before checkout. Redeem by December 31, 2026.
 
 Google requires a qualifying payment method. At the end of the offer you generally pay the standard monthly price unless you cancel.
 
-[Verify with Google](https://one.google.com/ai-student) · [Official terms](https://one.google.com/offer/studentoffer8?hl=en-US) · [Program details](https://gemini.google/students/)
+[Verify with Google](https://one.google.com/ai-student) · [Official terms](https://one.google.com/offer/studentoffer8?hl=en-US) · [Program details](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/)
 
 ## GitHub Copilot Pro
 
@@ -62,6 +62,20 @@ If you see only a paid checkout or trial, leave it and check your benefits. The 
 
 [Check Copilot access](https://github.com/settings/copilot) · [Official terms](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers)
 
+## Cloudflare Project Alexandria
+
+**Annual infrastructure credits** · Maintainers of nonprofit open-source projects · Sponsorship request
+
+The award depends on the project’s needs.
+
+Your project must operate on a nonprofit basis, use a recognized open-source license and fit Cloudflare’s program goals. Support may include extra Workers or Pages requests, R2 storage or a plan upgrade.
+
+Have your project website, repository and Cloudflare account ID ready. Explain what you provide to developers and which resources your project needs.
+
+Cloudflare offers recurring annual support with no fixed public dollar amount. Confirm the covered services, usage caps and charges beyond the grant before enabling paid features.
+
+[Open the sponsorship form](https://www.cloudflare.com/lp/project-alexandria/) · [Official terms](https://blog.cloudflare.com/expanding-our-support-for-oss-projects-with-project-alexandria/)
+
 ## ChatGPT for Teachers
 
 **Free through June 2028** · US K-12 teachers, staff and school leaders · School verification
@@ -76,6 +90,20 @@ The verified educator workspace is free through June 2028. OpenAI may change pri
 
 [Verify your school](https://chatgpt.com/k12-verification) · [Official terms](https://help.openai.com/en/articles/12844995-chatgpt-for-teachers)
 
+## ChatGPT Plus for US Service Members and Veterans
+
+**12 months free** · US service members leaving active duty and recent veterans · ID.me verification
+
+Renews at the standard monthly price unless canceled.
+
+You can apply if you’ll leave US active duty in the next 12 months or left in the past 12 months, including retirement. Each person can claim once on a personal ChatGPT account. Enterprise workspace members can’t redeem it.
+
+Sign in to the account you want to keep. Select Verify with ID.me, confirm your service end date and choose Claim offer. Check for the free year before completing checkout.
+
+Keep an eligible web Plus subscription active when applying. If you pay through an app store, wait for that subscription to end. Cancel before the first paid renewal to avoid a charge. Canceling early can end the benefit immediately.
+
+[Verify with OpenAI](https://chatgpt.com/veterans-claim) · [Official terms](https://help.openai.com/en/articles/12803158-chatgpt-plus-for-service-members-veterans-retirees-terms-of-service)
+
 ## GitHub Copilot Student
 
 **Free while verified** · Students approved by GitHub Education · Student verification
@@ -86,9 +114,23 @@ Apply using a GitHub personal account and evidence of current enrollment. Once v
 
 Use your school email or the enrollment documentation GitHub requests. Wait for the student plan to appear before activating it.
 
-A paid checkout is a different offer. If that is all you see, wait for the benefit to appear or contact GitHub Support.
+GitHub checks your eligibility monthly. If you see only paid options, wait a few days and try again before contacting GitHub Support.
 
 [Open education benefits](https://github.com/settings/education/benefits) · [Official terms](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students)
+
+## Codex for Students
+
+**$100 in Codex credits** · University students living and studying in the US or Canada · Student verification
+
+One grant per student. ChatGPT Free qualifies.
+
+You must be enrolled at a degree-granting university in the US or Canada and live in either country when you claim. The credits extend Codex usage beyond your ChatGPT plan’s limits.
+
+Sign in to the personal ChatGPT account you want to use. Verify your university email through SheerID. It can differ from your sign-in email. Check for 2,500 credits in your personal workspace.
+
+No purchase is required. The US grant expires 12 months after issue. It covers Codex usage on that account. API billing is separate.
+
+[Verify student status](https://chatgpt.com/codex/offers/students) · [Official terms](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service) · [Program details](https://developers.openai.com/community/students)
 
 ## Azure for Students
 
@@ -100,9 +142,23 @@ You need full-time enrollment at an accredited two- or four-year college that aw
 
 Use your school email to verify. One Azure for Students subscription is allowed per eligible customer. Check which services accept the credit.
 
-The offer does not require a credit card. The $100 is for eligible Azure services within 12 months and cannot be cashed out.
+No card is required. You can renew annually while eligible. If you use up the credit, Azure disables the subscription. Continuing on pay-as-you-go requires an upgrade.
 
 [Start with Microsoft](https://go.microsoft.com/fwlink/?linkid=2062405&clcid=0x409) · [Official terms](https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p/) · [Program details](https://azure.microsoft.com/en-us/free/students/)
+
+## Google Cloud Teaching Credits
+
+**Up to $100 for faculty, $50 per student** · Instructors and students in eligible US college courses · Faculty application
+
+Only the instructor applies. No credit card needed.
+
+The course must be at a regionally accredited, nonprofit US college or university that grants degrees. The instructor can request up to $100 for one faculty member and up to $50 each for enrolled students and other teaching staff.
+
+Faculty should include the course dates, a teaching link and a short description of the project. Students use the instructor’s link to verify their school email, then redeem the emailed coupon.
+
+Redeem within 16 weeks of the course start. Check the coupon for the end date, up to a year from the course start. Resources stop when credits run out. Back up your work before then.
+
+[Open the faculty application](https://edu.google.com/programs/credits/teaching/) · [Official terms](https://support.google.com/google-cloud-higher-ed/answer/10322773?hl=en) · [Program details](https://support.google.com/google-cloud-higher-ed/answer/10723190?hl=en)
 
 ## OpenAI Researcher Access
 
@@ -110,13 +166,27 @@ The offer does not require a credit card. The $100 is for eligible Azure service
 
 Applications are reviewed quarterly.
 
-Propose research on how AI is deployed, its risks or its effects on society. The research question, relevance and applicant’s affiliation are reviewed.
+You need an active affiliation with an academic or research institution. Nonprofits can apply for research projects. Operational support is excluded. Describe how you’ll study AI deployment, risks or societal effects.
 
 Prepare a proposal, your institutional details and how you’ll use the API. OpenAI uses SurveyMonkey Apply. Reviews take place in March, June, September and December.
 
-US grants expire one year after issue. The credits apply to API use. Your ChatGPT plan is separate.
+US credits expire after 12 months and can’t be renewed or transferred. Check the API organization and grant date before you start. Earlier usage and ChatGPT subscriptions aren’t covered.
 
 [Open the application](https://openai.smapply.org/prog/openai_researcher_access_program/) · [Official terms](https://help.openai.com/en/articles/10139500-researcher-access-program-faq) · [Program details](https://openai.com/form/researcher-access-program/)
+
+## Google Cloud Research Credits
+
+**Up to $5,000 for research** · Faculty, postdocs, PhD students and eligible nonprofit labs · Proposal review
+
+PhD student awards are capped at $1,000.
+
+Apply for a noncommercial research project at an eligible accredited academic institution or nonprofit research institution. US applicants qualify for consideration. A master’s program alone doesn’t qualify.
+
+Include a research proposal, a cost estimate and your Cloud Billing account ID. Activate an award within 60 days of the proposed start date. Wait for the credit to appear before running jobs.
+
+Billing information is required. Awards last up to 365 days or until used up. Check your award for the exact expiration date. Your billing account can incur charges outside the grant.
+
+[Open the research application](https://edu.google.com/programs/credits/research/) · [Official terms](https://support.google.com/google-cloud-higher-ed/answer/10723679?hl=en) · [Program details](https://support.google.com/google-cloud-higher-ed/answer/11448439?hl=en)
 
 ## GitHub Copilot Free
 
@@ -134,17 +204,59 @@ No credit card is required for Free. Check which plan you selected before accept
 
 ## Gemini API
 
-**Free API tier** · Developers prototyping in Google AI Studio · Usage limits
+**Free API tier** · Developers age 18 or older using Google AI Studio · Usage limits
 
 Only selected models. Free usage has data terms.
 
 Start with a personal Google account and a free project. Some projects require verification. Model availability and quotas can change.
 
-Choose a model with a free tier. Use non-sensitive test material. Review Google’s data terms before sending anything private.
+Select a free model and check the project’s billing tier. Google can use free-tier content to improve its products. Keep personal, confidential and sensitive data out of test prompts.
 
 Free quotas vary by model. Linking a billing account and upgrading changes how usage is billed.
 
-[Open AI Studio](https://aistudio.google.com/apikey) · [Official terms](https://ai.google.dev/gemini-api/docs/pricing) · [Program details](https://ai.google.dev/gemini-api/docs/billing)
+[Open AI Studio](https://aistudio.google.com/api-keys) · [Official terms](https://ai.google.dev/gemini-api/docs/pricing) · [Program details](https://ai.google.dev/gemini-api/docs/billing)
+
+## Google Cloud Starter Tier
+
+**Publish up to 10 web apps** · Individual developers publishing from Google AI Studio · Account check
+
+No card needed. One shared project per eligible account.
+
+Use an active personal Google Account with no current or previous paid Cloud Billing account. Workspace accounts are excluded. Google checks activity and location. AI Studio requires you to be at least 18.
+
+Open an app in Build mode and select Publish. If offered, choose Continue with free URL and then Publish your app. Anyone with the URL can open it. Remove private data first.
+
+There’s no fixed trial end or automatic paid upgrade. Quotas are shared across your apps. At a limit, usage pauses until it resets or you upgrade. A custom domain requires a paid project.
+
+[Open Google AI Studio](https://aistudio.google.com/apps) · [Official terms](https://aistudio.google.com/docs/aistudio-deploying.md) · [Program details](https://docs.cloud.google.com/docs/starter-tier)
+
+## Cloudflare Workers AI
+
+**10,000 Neurons a day** · Developers testing AI models through an API · Free tier
+
+The daily quota resets at midnight UTC.
+
+Workers Free includes a daily allowance for eligible models. Neurons measure compute, so the number of requests you can run depends on the model and the size of each request.
+
+Open Workers AI in the Cloudflare dashboard and select Use REST API. Choose a free model, run a small test and check the dashboard for the Neurons it used.
+
+You can start without a card. Free requests stop at the daily limit. Some models require a paid plan or prepaid credits. On Workers Paid, extra usage costs $0.011 per 1,000 Neurons.
+
+[Open Workers AI](https://dash.cloudflare.com/?to=/:account/ai/workers-ai) · [Official terms](https://developers.cloudflare.com/workers-ai/platform/pricing/) · [Program details](https://developers.cloudflare.com/workers-ai/get-started/rest-api/)
+
+## Vercel AI Gateway
+
+**$5 in credits per month** · Developers trying models through a Vercel team account · Free tier
+
+Requires a payment method. Buying credits ends the free tier.
+
+The monthly allowance starts with your team’s first AI Gateway request. Only selected models qualify, with lower request limits. You can try it locally without deploying an app to Vercel.
+
+Use Get API key on the AI Gateway page. Check the free model list before choosing a model and confirm a valid payment method is on file for the team.
+
+The allowance is per team. Purchasing AI Gateway credits switches the team to paid usage and ends the monthly free credit. Check your team’s billing settings before buying more.
+
+[Open AI Gateway](https://vercel.com/ai-gateway) · [Official terms](https://vercel.com/docs/ai-gateway/pricing) · [Program details](https://vercel.com/docs/ai-gateway/getting-started)
 
 ## AWS Free Plan
 
@@ -152,11 +264,11 @@ Free quotas vary by model. Linking a billing account and upgrading changes how u
 
 $100 at signup. Earn the rest through activities.
 
-New customers get $100 in credits upfront and can earn up to $100 more by completing eligible tasks. Only selected services are included in the Free Plan.
+Most new customers start on the Free Plan with $100 in credits and can earn up to $100 more through eligible activities. If you have or previously had an AWS account, you don’t qualify.
 
-Choose the Free Plan at signup. AWS may request a payment method for identity verification. Keep a copy of anything you need before the plan ends.
+Use the standard signup. Most new customers don’t need a payment method, though AWS may request one to verify identity. Back up your work before the credits expire.
 
-The Free Plan lasts up to six months or until the credits run out. The account closes unless you upgrade. Paid plans can incur costs.
+AWS suspends access after six months or when credits run out, whichever comes first. You have 90 days to upgrade to a paid plan to recover your data. After that, AWS deletes it.
 
 [Start with AWS](https://signin.aws.amazon.com/signup?request_type=builderId) · [Official terms](https://aws.amazon.com/free/free-tier-faqs/) · [Program details](https://aws.amazon.com/free/)
 
@@ -170,7 +282,7 @@ You must be new to the trial and have no history of paid use of Google Cloud, Ma
 
 Use eligible infrastructure services. This credit cannot pay for the Gemini API in AI Studio or Google Antigravity. Gemini platform services are also excluded for trial starts or upgrades on or after November 16, 2026.
 
-The trial ends when the credit runs out or 90 days pass. After a paid upgrade, costs beyond credits can be billed.
+Without a paid upgrade, Google stops the projects when you use up $300 or reach 90 days. If you upgrade, you pay for uncovered usage and keep leftover credit only until the original expiration date.
 
 [Start the cloud trial](https://console.cloud.google.com/freetrial) · [Official terms](https://docs.cloud.google.com/free/docs/free-cloud-features)
 
@@ -182,11 +294,11 @@ Requires an AWS Paid Tier account.
 
 For a startup founded in the last 10 years, before Series B. You must be new to Activate credits or requesting more than your previous award. Self-funded startups can apply for $1,000 and selected teams may reach $5,000 over time.
 
-Have a company profile, AWS account and Builder ID ready. For the Portfolio route, get an Org ID from your Activate Provider. Approved Portfolio grants can reach $200,000.
+Use your company email for the AWS Activate profile and the application. Link a paid AWS account. For Portfolio, request an Org ID from your Activate Provider. Approved Portfolio awards can reach $200,000.
 
-These are usage credits on a paid account. Costs outside the grant, including uncovered services, can be billed.
+Check the award’s expiration date and eligible services in the AWS Billing and Cost Management console. The paid account can incur charges for uncovered usage and services you keep running after credits end.
 
-[Apply for Activate](https://aws.amazon.com/startups/join?destination=/credits/apply) · [Official terms](https://aws.amazon.com/startups/credits/)
+[Apply for Activate](https://aws.amazon.com/startups/join?destination=/credits/apply) · [Official terms](https://aws.amazon.com/startups/credits/) · [Program details](https://aws.amazon.com/startups/faq/)
 
 ## Google Cloud for AI Startups
 
@@ -198,7 +310,7 @@ This route targets AI startups founded within five years, with a pre-seed or see
 
 Gather company, funding and billing details and describe how the product uses or will use Gemini. Google decides which grant tier applies.
 
-The AI-first tier can cover 100% of eligible year-one spend up to $250,000. In year two it covers 20% up to $100,000. Remaining usage is yours to pay.
+For AI-first startups, year one can cover 100% of eligible usage up to $250,000. Year two covers 20% up to $100,000. You pay the balance. Third-party models are billed separately.
 
 [Apply with Google Cloud](https://cloud.google.com/startup/apply?pt=AI#application-form) · [Official terms](https://cloud.google.com/startup/ai)
 
@@ -206,15 +318,29 @@ The AI-first tier can cover 100% of eligible year-one spend up to $250,000. In y
 
 **Up to $150,000 over time** · Founders building their own software product · Application
 
-Credit increases depend on verified progress.
+Card required. Azure switches to pay-as-you-go automatically.
 
 For privately held, for-profit companies that own their software, are based where Azure operates and have not raised Series C or received over $350,000 in free Azure credits. Agencies, consultancies, schools, government bodies and crypto miners are excluded.
 
-On Microsoft’s page, choose Get started now and sign in. Have your LinkedIn profile, business email and company details ready. Add a referral code if your investor is part of Microsoft’s network. Initial approval does not grant the full amount.
+Select Get started now. Have your LinkedIn profile, business email and company details ready. Startups new to Azure can start with $200 for up to 90 days and may reach $5,000 after verification. Larger awards depend on milestones or investor eligibility.
 
-Available credit depends on eligibility, milestones and Azure usage. Check the balance and expiration in your portal. Paid usage beyond your credits may cost extra.
+Activate within 90 days of accepting the agreement. Check the expiration date for your tier. Uncovered services can cost extra. Azure automatically switches to pay-as-you-go when the credit runs out or expires.
 
-[Open Microsoft for Startups](https://www.microsoft.com/en-us/startups) · [Official terms](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application)
+[Open Microsoft for Startups](https://www.microsoft.com/en-us/startups) · [Official terms](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application) · [Program details](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/mfs-faqs)
+
+## Cloudflare for Startups
+
+**Up to $350,000 for one year** · For-profit tech startups up to Series B · Application
+
+Requires a payment method. Workers AI and AI Gateway are excluded.
+
+First-time applicants need a technology product, a live website, a public social profile and a company founded within 10 years. The $10,000 tier includes self-funded teams with under $1 million raised. Higher tiers require partner funding.
+
+Select Apply now and use an email on your company domain. Check the 12-month funding window. Partner-backed tiers offer $100,000 or $350,000, with $5 million raised required for the top tier. Existing Enterprise customers are excluded.
+
+Credits end after a year or when used up. R2 and PlanetScale have separate caps. Cloudflare bills your payment method for overages, excluded products and ongoing paid usage after credits expire.
+
+[Open the startup application](https://www.cloudflare.com/startups/)
 
 ## GitHub Education · AI
 

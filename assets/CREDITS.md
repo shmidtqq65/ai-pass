@@ -9,3 +9,5 @@ These files identify the services listed in AI Pass. Each provider owns its mark
 - [microsoft.ico](https://azure.microsoft.com/favicon.ico?v2)
 - [github.png](https://github.githubassets.com/favicons/favicon.png)
 - [claude.svg](https://www.anthropic.com/press-kit)
+- [cloudflare.png](https://developers.cloudflare.com/favicon.png)
+- [vercel.png](https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-114x114.png)
