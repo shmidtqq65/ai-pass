@@ -142,7 +142,7 @@
     "vercel-gateway": {
       "application": "ok",
       "source": "ok",
-      "terms": "matched"
+      "terms": "review"
     },
     "workers-ai": {
       "application": "403",

@@ -248,7 +248,7 @@ You can start without a card. Free requests stop at the daily limit. Some models
 
 **$5 in credits per month** · Developers trying models through a Vercel team account · Free tier
 
-Requires a payment method. Buying credits ends the free tier.
+Terms may have changed. Check the provider before applying.
 
 The monthly allowance starts with your team’s first AI Gateway request. Only selected models qualify, with lower request limits. You can try it locally without deploying an app to Vercel.
 

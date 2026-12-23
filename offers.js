@@ -359,7 +359,7 @@ const catalog = {
       "benefit": "$5 in credits per month",
       "access": "Free tier",
       "audience": "Developers trying models through a Vercel team account",
-      "catch": "Requires a payment method. Buying credits ends the free tier.",
+      "catch": "Terms may have changed. Check the provider before applying.",
       "detail": "The monthly allowance starts with your team’s first AI Gateway request. Only selected models qualify, with lower request limits. You can try it locally without deploying an app to Vercel.",
       "prepare": "Use Get API key on the AI Gateway page. Check the free model list before choosing a model and confirm a valid payment method is on file for the team.",
       "billing": "The allowance is per team. Purchasing AI Gateway credits switches the team to paid usage and ends the monthly free credit. Check your team’s billing settings before buying more.",
