@@ -29,7 +29,7 @@ ALLOWED = ("github.com", "github.blog", "openai.com", "openai.smapply.org",
            "microsoft.com", "microsoftonline.com", "azure.com", "live.com",
            "aws.com", "aws.amazon.com", "signin.aws", "awsstatic.com")
 EXACT_HOSTS = {"blog.cloudflare.com", "www.cloudflare.com", "developers.cloudflare.com",
-               "dash.cloudflare.com", "vercel.com"}
+               "dash.cloudflare.com", "vercel.com", "kiro.dev", "replit.com", "pages.awscloud.com"}
 SEARCH = re.compile(r"free (?:access|tier|plan|trial)|(?:free|api|cloud) credits?|"
                     r"\b(?:for (?:students|educators|teachers|nonprofits|startups|open source)"
                     r"|student (?:plan|offer)|grants?|scholarships?|researcher access)\b", re.I)
@@ -131,6 +131,14 @@ def pack_offer(items, kind):
     selected = [items[k] for k in sorted(items) if items[k][0] == kind]
     names = [name for _, name, _ in selected]
     credit = kind == "credit"
+    billing = []
+    if credit and "Heroku" in names:
+        billing.append("Heroku credits don’t roll over or renew.")
+    if credit and "MongoDB" in names:
+        billing.append("Apply your Atlas code within 90 days. MongoDB requires a valid credit card or linked PayPal account.")
+    if not credit and "Camber" in names:
+        billing.append("Camber Student resets monthly and excludes GPU nodes.")
+    billing.append("Check each partner’s limits and billing terms before activating.")
     return dict(id="pack-"+kind, logo="github.png", name="GitHub Education · Cloud" if credit else "GitHub Education · AI",
                 roles=["student"], type=kind, access="Student verification",
                 audience="Students verified by GitHub Education",
@@ -140,7 +148,7 @@ def pack_offer(items, kind):
                 detail="Apply for the Pack with proof of enrollment. " +
                        " ".join(sentence for _, _, sentence in selected),
                 prepare="Open your education benefits, find the partner by name, and follow its redemption link. Confirm availability for your account.",
-                billing="Check each partner’s expiration, payment method and renewal terms before activating. Credits cover eligible usage only.",
+                billing=" ".join(billing),
                 apply=BENEFITS, source=PACK, action="Open education benefits")
 
 
@@ -169,7 +177,7 @@ def discover(source, body):
     return sorted(leads)[:12]
 
 
-def check_offer(offer, fetched, previous, day, rules):
+def check_offer(offer, fetched, previous, day, rules, *, now=None):
     source, apply = offer["source"], offer["apply"]
     terms_status, body = fetched[source]
     link_status = fetched[apply][0]
@@ -204,21 +212,24 @@ def check_offer(offer, fetched, previous, day, rules):
             state["deadline"] = offer["deadline"] = deadline
             caption = date.fromisoformat(deadline).strftime("%B %d, %Y").replace(" 0", " ")
             offer["prepare"] = re.sub(r"Redeem by [A-Za-z]+ \d{1,2}, \d{4}", "Redeem by " + caption, offer["prepare"])
-    if offer.get("deadline", "9999-12-31") < day:
+    deadline_day = day
+    if now is not None and offer.get("deadlineZone"):
+        deadline_day = now.astimezone(ZoneInfo(offer["deadlineZone"])).date().isoformat()
+    if offer.get("deadline", "9999-12-31") < deadline_day:
         state["expired"] = True
     if not state.get("hold") and (state["terms"] == "review" or link_status in ("404", "410")):
         offer["catch"] = "Terms may have changed. Check the provider before applying."
     return state
 
 
-def refresh(catalog, before, fetched, day, rules):
+def refresh(catalog, before, fetched, day, rules, *, now=None):
     entries = catalog["offers"]
     state = {"lastRun": day, "programs": {}, "discovery": {}, "leads": []}
     active = []
     for entry in entries:
         key = entry["id"]
         previous = before.get("programs", {}).get(key, {})
-        result = check_offer(entry, fetched, previous, day, rules)
+        result = check_offer(entry, fetched, previous, day, rules, now=now)
         state["programs"][key] = result
         if "hold" not in result and "expired" not in result:
             active.append(entry)
@@ -264,8 +275,9 @@ def main():
         fetched = dict(zip(urls, executor.map(fetch, urls)))
     if sum(code == "ok" for code, _ in fetched.values()) < len(urls) // 4:
         sys.exit("Too few sources reachable. Keeping the last successful release.")
-    day = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
-    result, state = refresh(catalog, previous, fetched, day, rules)
+    now = datetime.now(ZoneInfo("America/New_York"))
+    day = now.date().isoformat()
+    result, state = refresh(catalog, previous, fetched, day, rules, now=now)
     save(output, state)
     body = json.dumps(result, ensure_ascii=False, indent=2).replace("<", "\\u003c")
     (ROOT / "offers.js").write_text("// Generated from data/catalog.json and the daily checks.\nconst catalog = " +

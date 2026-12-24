@@ -31,7 +31,7 @@ Download the [source ZIP](https://github.com/shmidtqq65/ai-pass/archive/refs/hea
 - The scanner checks each curated provider page, selected terms and the signup link. It can miss changes. A sign-in page does not confirm eligibility.
 - Clear, supported offers from the [GitHub Student Developer Pack](https://education.github.com/pack) are grouped by benefit. They update from the partner list. After a failed fetch, cached partner data lasts up to 14 days.
 - The scanner reads five official news sources for additional leads. A headline alone goes to the review list. New terms and enrollment links outside the supported formats require source review.
-- Dated offers disappear after the listed deadline in New York. The US Google student deadline can change when the other required terms still match. If both provider links return 404 or 410 across checks at least two days apart, the listing is held for review. A failed scan or build leaves the last deployment online.
+- Dated offers disappear after the listed deadline in the provider’s specified time zone, or New York time by default. The US Google student deadline can change when the other required terms still match. If both provider links return 404 or 410 across checks at least two days apart, the listing is held for review. A failed scan or build leaves the last deployment online.
 
 ## Contribute a change
 

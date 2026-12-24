@@ -1,6 +1,6 @@
 // Generated from data/catalog.json and the daily checks.
 const catalog = {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "profiles": {
     "student": "Student",
     "oss": "Open source",
@@ -168,6 +168,26 @@ const catalog = {
       "action": "Open education benefits"
     },
     {
+      "id": "kiro-students",
+      "logo": "kiro.svg",
+      "name": "Kiro for Students",
+      "type": "plan",
+      "roles": [
+        "student"
+      ],
+      "benefit": "1,000 credits a month for a year",
+      "access": "Student verification",
+      "audience": "Students 18 or older at participating universities",
+      "catch": "No card needed. A paid upgrade ends the student benefit.",
+      "detail": "Check the school list before signing up. You must be enrolled at a participating university. The program terms specify a university email, so use that address for your individual Kiro account.",
+      "prepare": "Choose Sign up and verify. In Settings, open Students and select your school. Complete SheerID verification with your school email, name and date of birth. You may need proof of enrollment.",
+      "billing": "Unused credits expire each month. You can’t buy add-ons or rejoin after upgrading. After 12 months, your account returns to Kiro Free without a charge.",
+      "apply": "https://kiro.dev/students/",
+      "source": "https://kiro.dev/students/",
+      "info": "https://kiro.dev/students/terms/",
+      "action": "Check schools and sign up"
+    },
+    {
       "id": "codex-student",
       "logo": "openai.png",
       "name": "Codex for Students",
@@ -222,7 +242,7 @@ const catalog = {
       "catch": "Only the instructor applies. No credit card needed.",
       "detail": "The course must be at a regionally accredited, nonprofit US college or university that grants degrees. The instructor can request up to $100 for one faculty member and up to $50 each for enrolled students and other teaching staff.",
       "prepare": "Faculty should include the course dates, a teaching link and a short description of the project. Students use the instructor’s link to verify their school email, then redeem the emailed coupon.",
-      "billing": "Redeem within 16 weeks of the course start. Check the coupon for the end date, up to a year from the course start. Resources stop when credits run out. Back up your work before then.",
+      "billing": "Redeem within 16 weeks of the course start. Check the coupon for the end date, up to a year from the course start. Running virtual machines stop when credits run out. Back up your work before then.",
       "apply": "https://edu.google.com/programs/credits/teaching/",
       "source": "https://support.google.com/google-cloud-higher-ed/answer/10322773?hl=en",
       "info": "https://support.google.com/google-cloud-higher-ed/answer/10723190?hl=en",
@@ -270,6 +290,27 @@ const catalog = {
       "action": "Open the research application"
     },
     {
+      "id": "aws-research",
+      "logo": "aws.png",
+      "name": "AWS Cloud Credit for Research",
+      "type": "credit",
+      "roles": [
+        "researcher",
+        "student"
+      ],
+      "benefit": "Up to $5,000 for graduate students",
+      "access": "Proposal review",
+      "audience": "Graduate students, full-time faculty and research staff",
+      "catch": "Requires an AWS Paid Plan. Faculty and staff have no set award cap.",
+      "detail": "You must be a graduate or postgraduate student, full-time faculty member or full-time researcher at an accredited research institution. AWS reviews requests year-round and may award less than you request.",
+      "prepare": "Use your institutional email and AWS account number. Describe the project, AWS services, timeline, milestones and how you’ll share results. Allow 30 to 60 days for review.",
+      "billing": "The award expires one year after AWS adds it to your account or when you spend it, whichever comes first. AWS requires a valid card to redeem promotional codes. You pay for upfront fees, ineligible services and usage beyond the award.",
+      "apply": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+      "source": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+      "info": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/",
+      "action": "Open the AWS research application"
+    },
+    {
       "id": "copilot",
       "logo": "github.png",
       "name": "GitHub Copilot Free",
@@ -287,6 +328,26 @@ const catalog = {
       "apply": "https://github.com/github-copilot/free_signup",
       "source": "https://github.com/features/copilot/plans",
       "action": "Get Copilot Free"
+    },
+    {
+      "id": "kiro-free",
+      "logo": "kiro.svg",
+      "name": "Kiro Free",
+      "type": "plan",
+      "roles": [
+        "general"
+      ],
+      "benefit": "50 credits a month",
+      "access": "Free tier",
+      "audience": "Individual developers using Kiro for coding",
+      "catch": "Credits reset monthly. Complex tasks can use more than one.",
+      "detail": "Kiro Free includes a limited selection of AI models for coding. A credit measures work, so 50 credits won’t necessarily cover 50 prompts. Enterprise and AWS GovCloud accounts don’t qualify.",
+      "prepare": "Install the IDE or CLI. Sign in with an individual Google, GitHub or AWS Builder ID account and stay on Free.",
+      "billing": "Free costs $0 with no scheduled end date. Unused credits don’t carry over. Upgrading to a paid subscription requires a valid credit card.",
+      "apply": "https://kiro.dev/downloads/",
+      "source": "https://kiro.dev/pricing/",
+      "info": "https://kiro.dev/docs/getting-started/authentication/",
+      "action": "Get Kiro"
     },
     {
       "id": "gemini-api",
@@ -359,9 +420,9 @@ const catalog = {
       "benefit": "$5 in credits per month",
       "access": "Free tier",
       "audience": "Developers trying models through a Vercel team account",
-      "catch": "Terms may have changed. Check the provider before applying.",
+      "catch": "Requires a payment method. Buying credits ends the free tier.",
       "detail": "The monthly allowance starts with your team’s first AI Gateway request. Only selected models qualify, with lower request limits. You can try it locally without deploying an app to Vercel.",
-      "prepare": "Use Get API key on the AI Gateway page. Check the free model list before choosing a model and confirm a valid payment method is on file for the team.",
+      "prepare": "Select Get API key on the AI Gateway page. Add a valid payment method and choose a model marked Free Tier before your first request. The example model in the setup guide may require purchased credits.",
       "billing": "The allowance is per team. Purchasing AI Gateway credits switches the team to paid usage and ends the monthly free credit. Check your team’s billing settings before buying more.",
       "apply": "https://vercel.com/ai-gateway",
       "source": "https://vercel.com/docs/ai-gateway/pricing",
@@ -406,6 +467,27 @@ const catalog = {
       "apply": "https://console.cloud.google.com/freetrial",
       "source": "https://docs.cloud.google.com/free/docs/free-cloud-features",
       "action": "Start the cloud trial"
+    },
+    {
+      "id": "replit-pro",
+      "logo": "replit.png",
+      "name": "Replit Pro",
+      "type": "plan",
+      "roles": [
+        "founder"
+      ],
+      "benefit": "2 months free",
+      "access": "Business email verification",
+      "audience": "Founders and teams with an eligible company email",
+      "catch": "One offer per person. Personal email addresses don’t qualify.",
+      "detail": "Sign up between December 10 and December 31, 2026, with a work email on a domain Replit accepts. An address linked to a Replit account with an existing subscription is ineligible.",
+      "prepare": "Select Claim two free months and verify your work email. The offer closes December 31 at 11:59 p.m. Pacific. Confirm that you see the promotion before you continue.",
+      "billing": "The two months start when you verify your email. No credit card is required. Replit’s offer terms don’t specify renewal after the promotion. Check the workspace billing settings before adding a payment method.",
+      "deadline": "2026-12-31",
+      "deadlineZone": "America/Los_Angeles",
+      "apply": "https://replit.com/holiday-promo-2026",
+      "source": "https://replit.com/holiday-promo-2026",
+      "action": "Open the two-month offer"
     },
     {
       "id": "aws-activate",
@@ -454,13 +536,13 @@ const catalog = {
       "roles": [
         "founder"
       ],
-      "benefit": "Up to $150,000 over time",
+      "benefit": "Up to $150,000 on the standard path",
       "access": "Application",
       "audience": "Founders building their own software product",
       "catch": "Card required. Azure switches to pay-as-you-go automatically.",
       "detail": "For privately held, for-profit companies that own their software, are based where Azure operates and have not raised Series C or received over $350,000 in free Azure credits. Agencies, consultancies, schools, government bodies and crypto miners are excluded.",
-      "prepare": "Select Get started now. Have your LinkedIn profile, business email and company details ready. Startups new to Azure can start with $200 for up to 90 days and may reach $5,000 after verification. Larger awards depend on milestones or investor eligibility.",
-      "billing": "Activate within 90 days of accepting the agreement. Check the expiration date for your tier. Uncovered services can cost extra. Azure automatically switches to pay-as-you-go when the credit runs out or expires.",
+      "prepare": "New to Azure? Select Get started now and verify with LinkedIn. The initial $200 lasts up to 90 days. Business verification can unlock $4,800 more for up to 180 days. Later awards depend on milestones. Startups backed by a Microsoft Investor Network member may qualify for up to $350,000 with a referral code.",
+      "billing": "Activate credits within 90 days of accepting the agreement. A payment card is required. Azure bills uncovered usage and switches to pay-as-you-go when your credits expire or run out.",
       "apply": "https://www.microsoft.com/en-us/startups",
       "source": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application",
       "action": "Open Microsoft for Startups",
@@ -478,7 +560,7 @@ const catalog = {
       "access": "Application",
       "audience": "For-profit tech startups up to Series B",
       "catch": "Requires a payment method. Workers AI and AI Gateway are excluded.",
-      "detail": "First-time applicants need a technology product, a live website, a public social profile and a company founded within 10 years. The $10,000 tier includes self-funded teams with under $1 million raised. Higher tiers require partner funding.",
+      "detail": "First-time applicants must have a tech product, live website, public social profile and a company founded within 10 years. The $10,000 tier includes self-funded teams with under $1 million raised. Higher tiers require partner funding. Subsidiaries of established companies are excluded.",
       "prepare": "Select Apply now and use an email on your company domain. Check the 12-month funding window. Partner-backed tiers offer $100,000 or $350,000, with $5 million raised required for the top tier. Existing Enterprise customers are excluded.",
       "billing": "Credits end after a year or when used up. R2 and PlanetScale have separate caps. Cloudflare bills your payment method for overages, excluded products and ongoing paid usage after credits expire.",
       "apply": "https://www.cloudflare.com/startups/",
@@ -499,7 +581,7 @@ const catalog = {
       "catch": "Each partner sets its own limits and redemption terms.",
       "detail": "Apply for the Pack with proof of enrollment. Camber offers free access while you’re enrolled.",
       "prepare": "Open your education benefits, find the partner by name, and follow its redemption link. Confirm availability for your account.",
-      "billing": "Check each partner’s expiration, payment method and renewal terms before activating. Credits cover eligible usage only.",
+      "billing": "Camber Student resets monthly and excludes GPU nodes. Check each partner’s limits and billing terms before activating.",
       "apply": "https://github.com/settings/education/benefits",
       "source": "https://education.github.com/pack",
       "action": "Open education benefits"
@@ -518,13 +600,13 @@ const catalog = {
       "catch": "Each partner sets its own limits and redemption terms.",
       "detail": "Apply for the Pack with proof of enrollment. Heroku offers $13 per month for 24 months. MongoDB offers $50 in credits.",
       "prepare": "Open your education benefits, find the partner by name, and follow its redemption link. Confirm availability for your account.",
-      "billing": "Check each partner’s expiration, payment method and renewal terms before activating. Credits cover eligible usage only.",
+      "billing": "Heroku credits don’t roll over or renew. Apply your Atlas code within 90 days. MongoDB requires a valid credit card or linked PayPal account. Check each partner’s limits and billing terms before activating.",
       "apply": "https://github.com/settings/education/benefits",
       "source": "https://education.github.com/pack",
       "action": "Open education benefits"
     }
   ],
-  "lastScan": "2026-12-23"
+  "lastScan": "2026-12-24"
 }
 
 if (typeof module !== 'undefined') module.exports = catalog

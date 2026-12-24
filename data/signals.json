@@ -51,6 +51,15 @@
     "free",
     "every month"
   ],
+  "kiro-students": [
+    "1,000 credits per month free for one year",
+    "18 years old",
+    "sheerid",
+    "no credit card required",
+    "automatically downgraded",
+    "cannot rejoin",
+    "do not roll over"
+  ],
   "codex-student": [
     "\\$100 in credits",
     "degree.granting universities",
@@ -88,10 +97,26 @@
     "365 days",
     "research"
   ],
+  "aws-research": [
+    "free tier accounts will be ineligible",
+    "student awards are capped at a maximum of \\$5,?000",
+    "faculty and staff awards are not capped",
+    "30 to 60 days",
+    "valid for one year",
+    "rolling basis",
+    "upfront fee"
+  ],
   "copilot": [
     "2,000",
     "completion",
     "free"
+  ],
+  "kiro-free": [
+    "perpetual kiro free tier",
+    "\\b50 credits per month",
+    "unused credits do not roll over",
+    "paid subscription requires a valid credit card",
+    "not available in kiro enterprise or aws govcloud"
   ],
   "gemini-api": [
     "free input & output tokens",
@@ -116,7 +141,7 @@
     "\\$5/month",
     "free tier",
     "first ai gateway request",
-    "subset of models",
+    "free[ -]tier eligible models|subset of models",
     "monthly free credit no longer applies"
   ],
   "aws-free": [
@@ -132,6 +157,15 @@
     "gemini api",
     "november 16, 2026",
     "antigravity"
+  ],
+  "replit-pro": [
+    "eligible company domain",
+    "existing subscription are not eligible",
+    "december 31, 2026, 11:59 p\\.m\\. pst",
+    "2 months of replit pro free",
+    "starting at verification",
+    "no credit card required",
+    "limit one per person"
   ],
   "aws-activate": [
     "\\$1,?000|1,?000 usd",
@@ -152,7 +186,10 @@
     "privately held",
     "azure",
     "150,?000",
-    "automatically converts to pay.as.you.go"
+    "automatically converts to pay.as.you.go",
+    "\\$350,?000 in startup credits",
+    "investor network",
+    "\\$200 in (?:azure|starter) credits"
   ],
   "cloudflare-startups": [
     "\\$350,?000",

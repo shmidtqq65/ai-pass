@@ -7,7 +7,7 @@
     "Google": "ok",
     "OpenAI": "ok"
   },
-  "lastRun": "2026-12-23",
+  "lastRun": "2026-12-24",
   "leads": [],
   "pack": {
     "cambercloud": [
@@ -26,7 +26,7 @@
       "MongoDB offers $50 in credits."
     ]
   },
-  "packChecked": "2026-12-23",
+  "packChecked": "2026-12-24",
   "programs": {
     "aws-activate": {
       "application": "ok",
@@ -34,6 +34,11 @@
       "terms": "matched"
     },
     "aws-free": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "aws-research": {
       "application": "ok",
       "source": "ok",
       "terms": "matched"
@@ -124,7 +129,22 @@
       "source": "ok",
       "terms": "matched"
     },
+    "kiro-free": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "kiro-students": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
     "microsoft": {
+      "application": "ok",
+      "source": "ok",
+      "terms": "matched"
+    },
+    "replit-pro": {
       "application": "ok",
       "source": "ok",
       "terms": "matched"
@@ -142,10 +162,10 @@
     "vercel-gateway": {
       "application": "ok",
       "source": "ok",
-      "terms": "review"
+      "terms": "matched"
     },
     "workers-ai": {
-      "application": "403",
+      "application": "ok",
       "source": "ok",
       "terms": "matched"
     }

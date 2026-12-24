@@ -1,6 +1,6 @@
 # AI Pass directory
 
-US offers · Last automated scan 2026-12-23 · Last full review of curated offers 2026-12-23. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
+US offers · Last automated scan 2026-12-24 · Last full review of curated offers 2026-12-24. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
 
 Scans check selected terms and may miss changes. This snapshot can include offers that expired after the scan. Confirm availability and price with the provider before signing up.
 
@@ -118,6 +118,20 @@ GitHub checks your eligibility monthly. If you see only paid options, wait a few
 
 [Open education benefits](https://github.com/settings/education/benefits) · [Official terms](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students)
 
+## Kiro for Students
+
+**1,000 credits a month for a year** · Students 18 or older at participating universities · Student verification
+
+No card needed. A paid upgrade ends the student benefit.
+
+Check the school list before signing up. You must be enrolled at a participating university. The program terms specify a university email, so use that address for your individual Kiro account.
+
+Choose Sign up and verify. In Settings, open Students and select your school. Complete SheerID verification with your school email, name and date of birth. You may need proof of enrollment.
+
+Unused credits expire each month. You can’t buy add-ons or rejoin after upgrading. After 12 months, your account returns to Kiro Free without a charge.
+
+[Check schools and sign up](https://kiro.dev/students/) · [Program details](https://kiro.dev/students/terms/)
+
 ## Codex for Students
 
 **$100 in Codex credits** · University students living and studying in the US or Canada · Student verification
@@ -156,7 +170,7 @@ The course must be at a regionally accredited, nonprofit US college or universit
 
 Faculty should include the course dates, a teaching link and a short description of the project. Students use the instructor’s link to verify their school email, then redeem the emailed coupon.
 
-Redeem within 16 weeks of the course start. Check the coupon for the end date, up to a year from the course start. Resources stop when credits run out. Back up your work before then.
+Redeem within 16 weeks of the course start. Check the coupon for the end date, up to a year from the course start. Running virtual machines stop when credits run out. Back up your work before then.
 
 [Open the faculty application](https://edu.google.com/programs/credits/teaching/) · [Official terms](https://support.google.com/google-cloud-higher-ed/answer/10322773?hl=en) · [Program details](https://support.google.com/google-cloud-higher-ed/answer/10723190?hl=en)
 
@@ -188,6 +202,20 @@ Billing information is required. Awards last up to 365 days or until used up. Ch
 
 [Open the research application](https://edu.google.com/programs/credits/research/) · [Official terms](https://support.google.com/google-cloud-higher-ed/answer/10723679?hl=en) · [Program details](https://support.google.com/google-cloud-higher-ed/answer/11448439?hl=en)
 
+## AWS Cloud Credit for Research
+
+**Up to $5,000 for graduate students** · Graduate students, full-time faculty and research staff · Proposal review
+
+Requires an AWS Paid Plan. Faculty and staff have no set award cap.
+
+You must be a graduate or postgraduate student, full-time faculty member or full-time researcher at an accredited research institution. AWS reviews requests year-round and may award less than you request.
+
+Use your institutional email and AWS account number. Describe the project, AWS services, timeline, milestones and how you’ll share results. Allow 30 to 60 days for review.
+
+The award expires one year after AWS adds it to your account or when you spend it, whichever comes first. AWS requires a valid card to redeem promotional codes. You pay for upfront fees, ineligible services and usage beyond the award.
+
+[Open the AWS research application](https://pages.awscloud.com/aws-cloud-credit-for-research.html) · [Program details](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/)
+
 ## GitHub Copilot Free
 
 **2,000 completions a month** · Individual developers with a GitHub account · Free tier
@@ -201,6 +229,20 @@ Sign in to GitHub and select Copilot Free. Check for an education or maintainer 
 No credit card is required for Free. Check which plan you selected before accepting any paid upgrade.
 
 [Get Copilot Free](https://github.com/github-copilot/free_signup) · [Official terms](https://github.com/features/copilot/plans)
+
+## Kiro Free
+
+**50 credits a month** · Individual developers using Kiro for coding · Free tier
+
+Credits reset monthly. Complex tasks can use more than one.
+
+Kiro Free includes a limited selection of AI models for coding. A credit measures work, so 50 credits won’t necessarily cover 50 prompts. Enterprise and AWS GovCloud accounts don’t qualify.
+
+Install the IDE or CLI. Sign in with an individual Google, GitHub or AWS Builder ID account and stay on Free.
+
+Free costs $0 with no scheduled end date. Unused credits don’t carry over. Upgrading to a paid subscription requires a valid credit card.
+
+[Get Kiro](https://kiro.dev/downloads/) · [Official terms](https://kiro.dev/pricing/) · [Program details](https://kiro.dev/docs/getting-started/authentication/)
 
 ## Gemini API
 
@@ -248,11 +290,11 @@ You can start without a card. Free requests stop at the daily limit. Some models
 
 **$5 in credits per month** · Developers trying models through a Vercel team account · Free tier
 
-Terms may have changed. Check the provider before applying.
+Requires a payment method. Buying credits ends the free tier.
 
 The monthly allowance starts with your team’s first AI Gateway request. Only selected models qualify, with lower request limits. You can try it locally without deploying an app to Vercel.
 
-Use Get API key on the AI Gateway page. Check the free model list before choosing a model and confirm a valid payment method is on file for the team.
+Select Get API key on the AI Gateway page. Add a valid payment method and choose a model marked Free Tier before your first request. The example model in the setup guide may require purchased credits.
 
 The allowance is per team. Purchasing AI Gateway credits switches the team to paid usage and ends the monthly free credit. Check your team’s billing settings before buying more.
 
@@ -286,6 +328,22 @@ Without a paid upgrade, Google stops the projects when you use up $300 or reach 
 
 [Start the cloud trial](https://console.cloud.google.com/freetrial) · [Official terms](https://docs.cloud.google.com/free/docs/free-cloud-features)
 
+## Replit Pro
+
+**2 months free** · Founders and teams with an eligible company email · Business email verification
+
+**Redeem by 2026-12-31.**
+
+One offer per person. Personal email addresses don’t qualify.
+
+Sign up between December 10 and December 31, 2026, with a work email on a domain Replit accepts. An address linked to a Replit account with an existing subscription is ineligible.
+
+Select Claim two free months and verify your work email. The offer closes December 31 at 11:59 p.m. Pacific. Confirm that you see the promotion before you continue.
+
+The two months start when you verify your email. No credit card is required. Replit’s offer terms don’t specify renewal after the promotion. Check the workspace billing settings before adding a payment method.
+
+[Open the two-month offer](https://replit.com/holiday-promo-2026)
+
 ## AWS Activate
 
 **$1,000 to start for founders** · Self-funded or provider-backed startups · Application
@@ -316,15 +374,15 @@ For AI-first startups, year one can cover 100% of eligible usage up to $250,000.
 
 ## Microsoft for Startups
 
-**Up to $150,000 over time** · Founders building their own software product · Application
+**Up to $150,000 on the standard path** · Founders building their own software product · Application
 
 Card required. Azure switches to pay-as-you-go automatically.
 
 For privately held, for-profit companies that own their software, are based where Azure operates and have not raised Series C or received over $350,000 in free Azure credits. Agencies, consultancies, schools, government bodies and crypto miners are excluded.
 
-Select Get started now. Have your LinkedIn profile, business email and company details ready. Startups new to Azure can start with $200 for up to 90 days and may reach $5,000 after verification. Larger awards depend on milestones or investor eligibility.
+New to Azure? Select Get started now and verify with LinkedIn. The initial $200 lasts up to 90 days. Business verification can unlock $4,800 more for up to 180 days. Later awards depend on milestones. Startups backed by a Microsoft Investor Network member may qualify for up to $350,000 with a referral code.
 
-Activate within 90 days of accepting the agreement. Check the expiration date for your tier. Uncovered services can cost extra. Azure automatically switches to pay-as-you-go when the credit runs out or expires.
+Activate credits within 90 days of accepting the agreement. A payment card is required. Azure bills uncovered usage and switches to pay-as-you-go when your credits expire or run out.
 
 [Open Microsoft for Startups](https://www.microsoft.com/en-us/startups) · [Official terms](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application) · [Program details](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/mfs-faqs)
 
@@ -334,7 +392,7 @@ Activate within 90 days of accepting the agreement. Check the expiration date fo
 
 Requires a payment method. Workers AI and AI Gateway are excluded.
 
-First-time applicants need a technology product, a live website, a public social profile and a company founded within 10 years. The $10,000 tier includes self-funded teams with under $1 million raised. Higher tiers require partner funding.
+First-time applicants must have a tech product, live website, public social profile and a company founded within 10 years. The $10,000 tier includes self-funded teams with under $1 million raised. Higher tiers require partner funding. Subsidiaries of established companies are excluded.
 
 Select Apply now and use an email on your company domain. Check the 12-month funding window. Partner-backed tiers offer $100,000 or $350,000, with $5 million raised required for the top tier. Existing Enterprise customers are excluded.
 
@@ -352,7 +410,7 @@ Apply for the Pack with proof of enrollment. Camber offers free access while you
 
 Open your education benefits, find the partner by name, and follow its redemption link. Confirm availability for your account.
 
-Check each partner’s expiration, payment method and renewal terms before activating. Credits cover eligible usage only.
+Camber Student resets monthly and excludes GPU nodes. Check each partner’s limits and billing terms before activating.
 
 [Open education benefits](https://github.com/settings/education/benefits) · [Official terms](https://education.github.com/pack)
 
@@ -366,6 +424,6 @@ Apply for the Pack with proof of enrollment. Heroku offers $13 per month for 24 
 
 Open your education benefits, find the partner by name, and follow its redemption link. Confirm availability for your account.
 
-Check each partner’s expiration, payment method and renewal terms before activating. Credits cover eligible usage only.
+Heroku credits don’t roll over or renew. Apply your Atlas code within 90 days. MongoDB requires a valid credit card or linked PayPal account. Check each partner’s limits and billing terms before activating.
 
 [Open education benefits](https://github.com/settings/education/benefits) · [Official terms](https://education.github.com/pack)

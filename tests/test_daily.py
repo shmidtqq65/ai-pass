@@ -1,5 +1,6 @@
 from unittest import TestCase
-from scripts.refresh import (ROOT, check_offer, pack_items, discover, refresh,
+from datetime import datetime
+from scripts.refresh import (ROOT, check_offer, pack_items, pack_offer, discover, refresh,
                              trusted, FEEDS, PACK, plain)
 import copy
 import json
@@ -33,11 +34,12 @@ class DailyChecks(TestCase):
 
     def test_new_provider_links_require_exact_hosts(self):
         for host in ("blog.cloudflare.com", "www.cloudflare.com", "dash.cloudflare.com",
-                     "developers.cloudflare.com", "vercel.com"):
+                     "developers.cloudflare.com", "vercel.com", "kiro.dev", "replit.com", "pages.awscloud.com"):
             self.assertTrue(trusted("https://" + host + "/"))
             self.assertFalse(trusted("https://other." + host + "/"))
             self.assertFalse(trusted("https://" + host + ".example.org/"))
-        for host in ("user.vercel.app", "project.pages.dev", "user.workers.dev", "other.cloudflare.com"):
+        for host in ("user.vercel.app", "project.pages.dev", "user.workers.dev", "other.cloudflare.com",
+                     "project.replit.app", "user.replit.dev", "other.awscloud.com", "app.kiro.dev"):
             self.assertFalse(trusted("https://" + host + "/"))
 
     def test_reject_unsafe_destinations_and_injected_text(self):
@@ -62,6 +64,15 @@ class DailyChecks(TestCase):
             result = scan(program("claude"), code)
             self.assertNotIn("hold", result)
             self.assertEqual(result["terms"], "unreadable")
+
+    def test_partner_notes_only_appear_with_the_matching_active_offer(self):
+        items = {"mongodb": ["credit", "MongoDB", "MongoDB offers $50 in credits."],
+                 "cambercloud": ["plan", "Camber", "Student plan."]}
+        credit = pack_offer(items, "credit")["billing"]
+        self.assertIn("90 days", credit)
+        self.assertNotIn("Heroku", credit)
+        self.assertNotIn("Camber", credit)
+        self.assertNotIn("MongoDB", pack_offer(items, "plan")["billing"])
 
     def test_both_links_must_be_missing_over_multiple_days(self):
         first = scan(program("chatgpt"), "404")
@@ -96,6 +107,27 @@ class DailyChecks(TestCase):
         post = "<item><title><![CDATA[API credits for students]]></title><link>" + url + "</link></item>"
         self.assertEqual(discover(FEEDS["OpenAI"], post), [url])
         self.assertEqual(discover(FEEDS["OpenAI"], post.replace("openai.com", "bad.example")), [])
+
+    def test_local_promotion_deadline_is_not_cut_short_by_the_eastern_scan(self):
+        offer = {"id": "test-promo", "source": "https://replit.com/", "apply": "https://replit.com/",
+                 "deadline": "2026-12-31", "deadlineZone": "America/Los_Angeles"}
+        date = "2027-01-01"
+        pages = {offer["source"]: ("ok", "No credit card required")}
+
+        def result(time):
+            instant = datetime.fromisoformat(date + time)
+            return check_offer(offer.copy(), pages, {}, date, rules, now=instant)
+
+        self.assertNotIn("expired", result("T07:59:59+00:00"))
+        self.assertTrue(result("T08:00:00+00:00")["expired"])
+
+    def test_vercel_program_still_requires_monthly_credit_and_free_models(self):
+        offer = program("vercel-gateway")
+        text = ("Free Tier eligible models. $5/month. First AI Gateway request. "
+                "After a purchase the monthly free credit no longer applies.")
+        self.assertEqual(scan(offer, "ok", text)["terms"], "matched")
+        for change in (text.replace("$5", "$3"), text.replace("Free Tier eligible models", "Free tier")):
+            self.assertEqual(scan(offer, "ok", change)["terms"], "review")
 
     def test_pack_failure_and_expiration(self):
         replies = dict.fromkeys([PACK, *FEEDS.values()], ("503", ""))

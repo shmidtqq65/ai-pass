@@ -11,9 +11,12 @@ let persistent = true
 let noticeTimer
 let active = ''
 const ids = new Set(catalog.offers.map(item => item.id))
-const today = new Intl.DateTimeFormat('sv-SE', {
-  timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'
-}).format(new Date())
+function dayIn(timeZone) {
+  return new Intl.DateTimeFormat('sv-SE', {
+    timeZone, year: 'numeric', month: '2-digit', day: '2-digit'
+  }).format(new Date())
+}
+const today = dayIn('America/New_York')
 
 function dateLabel(date) {
   return new Date(date + 'T12:00:00Z').toLocaleDateString('en-US', {
@@ -22,7 +25,7 @@ function dateLabel(date) {
 }
 
 function liveOffers() {
-  return catalog.offers.filter(o => !o.deadline || o.deadline >= today)
+  return catalog.offers.filter(o => !o.deadline || o.deadline >= dayIn(o.deadlineZone || 'America/New_York'))
 }
 
 function matches(item) {

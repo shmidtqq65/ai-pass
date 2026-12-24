@@ -11,3 +11,5 @@ These files identify the services listed in AI Pass. Each provider owns its mark
 - [claude.svg](https://www.anthropic.com/press-kit)
 - [cloudflare.png](https://developers.cloudflare.com/favicon.png)
 - [vercel.png](https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-114x114.png)
+- [kiro.svg](https://kiro.dev/icon.svg)
+- [replit.png](https://replit.com/public/icons/favicon-prompt-192-rebrand.png)
