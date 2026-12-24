@@ -12,12 +12,12 @@ Find US offers for AI subscriptions, developer tools and cloud credits. See who 
 
 Select multiple profiles to see offers matching any of them. Add No affiliation for general programs. Open a row to read the requirements, then follow the provider’s link. Every provider makes its own decisions. Some offers require a payment method, verification or a paid billing account. Credit caps are maximums.
 
-For example, the [Google Cloud trial](https://shmidtqq65.github.io/ai-pass/#cloud-trial) has exclusions that matter if you’re building with Gemini. Compare it with the [Gemini API free tier](https://shmidtqq65.github.io/ai-pass/#gemini-api) before you start a project.
+For example, the [Google Cloud trial](https://shmidtqq65.github.io/ai-pass/cloud-trial/) has exclusions that matter if you’re building with Gemini. Compare it with the [Gemini API free tier](https://shmidtqq65.github.io/ai-pass/gemini-api/) before you start a project.
 
 ## Save or share a shortlist
 
 - Use the bookmark beside an offer. Open Saved to download your current list as a text file.
-- Copy link shares your selected profiles and benefit type. Copy program link shares one offer.
+- Copy link shares your selected profiles and benefit type. Copy program link opens a specific offer, like [Claude Ultra](https://shmidtqq65.github.io/ai-pass/claude/), [ChatGPT Pro](https://shmidtqq65.github.io/ai-pass/chatgpt/) or [Google AI Pro](https://shmidtqq65.github.io/ai-pass/gemini/).
 - AI Pass stores bookmarks in your browser when possible. It has no application backend, tracker, affiliate links or accounts. GitHub Pages and the services you visit have their own privacy policies.
 
 ## Run locally
@@ -29,6 +29,7 @@ Download the [source ZIP](https://github.com/shmidtqq65/ai-pass/archive/refs/hea
 [Daily checks](https://github.com/shmidtqq65/ai-pass/actions/workflows/daily.yml) run at 06:17 UTC, after pushes to main and on manual runs. The site shows the last scan date. About shows the last full review of the curated list. The [check report](data/checks.json) identifies blocked requests, sign-in pages and possible changes.
 
 - The scanner checks each curated provider page, selected terms and the signup link. It can miss changes. A sign-in page does not confirm eligibility.
+- Each build generates a directory and link preview for each program from its ID. Keep the ID stable when changing an offer so shared links continue to work.
 - Clear, supported offers from the [GitHub Student Developer Pack](https://education.github.com/pack) are grouped by benefit. They update from the partner list. After a failed fetch, cached partner data lasts up to 14 days.
 - The scanner reads five official news sources for additional leads. A headline alone goes to the review list. New terms and enrollment links outside the supported formats require source review.
 - Dated offers disappear after the listed deadline in the provider’s specified time zone, or New York time by default. The US Google student deadline can change when the other required terms still match. If both provider links return 404 or 410 across checks at least two days apart, the listing is held for review. A failed scan or build leaves the last deployment online.

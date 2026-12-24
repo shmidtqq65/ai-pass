@@ -3,6 +3,8 @@
 const byId = id => document.getElementById(id)
 const bookmarkKey = 'ai-pass.saved.v1'
 const publicUrl = 'https://shmidtqq65.github.io/ai-pass/'
+// app.js and the shared assets live at the catalog root, even on a program page.
+const siteRoot = new URL('.', document.currentScript.src)
 const icon = byId('favorites').querySelector('svg')
 const roles = new Set()
 let saved = new Set()
@@ -81,14 +83,20 @@ function persist() {
 }
 
 function currentURL(id = '') {
-  const url = new URL(location.protocol === 'file:' ? publicUrl : location.href)
-  url.search = ''
-  url.hash = id
+  const url = new URL(id ? id + '/' : '.', location.protocol === 'file:' ? publicUrl : siteRoot)
   if (!id && !onlySaved) {
     if (roles.size) url.searchParams.set('for', [...roles].join(','))
     if (byId('type').value !== 'all') url.searchParams.set('type', byId('type').value)
   }
   return url.href
+}
+
+function updateAddress() {
+  if (location.protocol === 'file:') return
+  const url = currentURL(onlySaved ? '' : active)
+  if (url !== location.href) history.replaceState(history.state, '', url)
+  const item = catalog.offers.find(o => o.id === active)
+  document.title = item ? item.name + ' · ' + item.benefit + ' | AI Pass' : 'AI Pass · Free AI plans and credits'
 }
 
 async function copyLink(id = '') {
@@ -199,6 +207,7 @@ function row(o) {
     active = open ? o.id : ''
     panel.hidden = !open
     toggle.setAttribute('aria-expanded', String(open))
+    updateAddress()
     if (toggle.getBoundingClientRect().top < 0) toggle.scrollIntoView({block:'start'})
   })
   toggle.setAttribute('aria-expanded', String(o.id === active))
@@ -210,7 +219,7 @@ function row(o) {
   img.height = 32
   img.alt = ''
   img.addEventListener('error', () => { mark.hidden = true })
-  img.src = 'assets/' + o.logo
+  img.src = new URL('assets/' + o.logo, siteRoot).href
   mark.append(img)
   const name = el('span', 'name')
   name.append(el('strong', '', o.name), el('span','audience',o.audience))
@@ -231,7 +240,7 @@ function row(o) {
   return item
 }
 
-function render() {
+function render(updateURL = true) {
   const live = liveOffers()
   const items = live.filter(matches)
   if (!items.some(o => o.id === active)) active = ''
@@ -259,26 +268,33 @@ function render() {
   byId('scope').textContent = roles.size && !roles.has('general')
     ? 'Select No affiliation to include general offers too. Each provider makes the final decision.'
     : 'These are possible matches. Only the provider can approve you. Always check the current terms.'
+  if (updateURL) updateAddress()
 }
 
 function initialize() {
   readSaved()
+  if (location.protocol !== 'file:') document.querySelector('.brand').href = siteRoot.href
   const params = new URLSearchParams(location.search)
   for (const key of (params.get('for') || '').split(',')) {
     if (Object.hasOwn(catalog.profiles, key)) roles.add(key)
   }
   if (['plan','credit'].includes(params.get('type'))) byId('type').value = params.get('type')
   const anchor = location.hash.slice(1)
-  if (ids.has(anchor)) {
+  const legacy = ids.has(anchor)
+  const program = legacy ? anchor : document.documentElement.dataset.program
+  if (ids.has(program)) {
     roles.clear()
     byId('type').value = 'all'
-    active = anchor
+    active = program
   }
   byId('updated').textContent = 'Last scan ' + dateLabel(catalog.lastScan || catalog.checked)
   byId('review').textContent = 'The last full review of the curated offers was on ' + dateLabel(catalog.checked) + '. Daily scans check program links and selected terms. They can miss changes.'
   const old = Date.parse(today) - Date.parse(catalog.checked) > 30 * 86400000
   const expired = active && !liveOffers().some(o => o.id === active)
-  if (old || expired) {
+  if (program && !ids.has(program)) {
+    byId('warning').hidden = false
+    byId('warning').textContent = 'This program is currently unavailable. Browse current offers below.'
+  } else if (old || expired) {
     byId('warning').hidden = false
     byId('warning').textContent = expired ? 'That offer has passed its listed deadline. Other programs are below.' : 'The last full review was over 30 days ago. Verify availability with each provider.'
   }
@@ -302,7 +318,7 @@ function initialize() {
     render()
   }
   byId('export').onclick = saveList
-  byId('type').onchange = render
+  byId('type').onchange = () => render()
   byId('share').onclick = () => copyLink()
   byId('reset').onclick = () => {
     roles.clear()
@@ -311,8 +327,14 @@ function initialize() {
     render()
     byId('profiles').firstChild.focus()
   }
-  render()
-  if (active) requestAnimationFrame(() => byId(active)?.scrollIntoView({block:'start'}))
+  render(legacy)
+  if (active && location.hash !== '#matches') {
+    // Align the shared offer without leaving half of the previous row above it.
+    requestAnimationFrame(() => {
+      const card = byId(active)
+      if (card) window.scrollBy(0, card.getBoundingClientRect().top)
+    })
+  }
 }
 
 initialize()

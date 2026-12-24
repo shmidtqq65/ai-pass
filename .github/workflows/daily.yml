@@ -35,6 +35,7 @@ jobs:
           mkdir _site
           cp index.html app.js style.css offers.js preview.png DIRECTORY.md _site/
           cp -R assets _site/
+          node scripts/pages.cjs
           python3 -B scripts/summary.py >> "$GITHUB_STEP_SUMMARY"
       - name: Save only the generated catalog and check results
         env:
