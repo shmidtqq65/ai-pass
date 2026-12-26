@@ -1,6 +1,6 @@
 # AI Pass directory
 
-US offers · Last automated scan 2026-12-25 · Last full review of curated offers 2026-12-24. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
+US offers · Last automated scan 2026-12-26 · Last full review of curated offers 2026-12-24. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
 
 Scans check selected terms and may miss changes. This snapshot can include offers that expired after the scan. Confirm availability and price with the provider before signing up.
 
