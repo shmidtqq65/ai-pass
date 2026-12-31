@@ -7,7 +7,7 @@
     "Google": "ok",
     "OpenAI": "ok"
   },
-  "lastRun": "2026-12-30",
+  "lastRun": "2026-12-31",
   "leads": [],
   "pack": {
     "cambercloud": [
@@ -26,7 +26,7 @@
       "MongoDB offers $50 in credits."
     ]
   },
-  "packChecked": "2026-12-30",
+  "packChecked": "2026-12-31",
   "programs": {
     "aws-activate": {
       "application": "ok",
