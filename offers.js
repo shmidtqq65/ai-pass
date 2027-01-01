@@ -51,27 +51,6 @@ const catalog = {
       "info": "https://developers.openai.com/codex/codex-for-oss-terms"
     },
     {
-      "id": "gemini",
-      "logo": "gemini.svg",
-      "name": "Google AI Pro",
-      "type": "plan",
-      "roles": [
-        "student"
-      ],
-      "benefit": "12 months free",
-      "access": "Student verification",
-      "audience": "US college students age 18 or older",
-      "deadline": "2026-12-31",
-      "catch": "Payment method required. Renews at the monthly price.",
-      "detail": "Use a personal Google Account and verify current enrollment with SheerID. Google excludes family group members, supervised accounts and some third-party or bundled plans.",
-      "prepare": "Start with your personal account at Google One. Confirm the US 12-month trial and the renewal price before checkout. Redeem by December 31, 2026.",
-      "billing": "Google requires a qualifying payment method. At the end of the offer you generally pay the standard monthly price unless you cancel.",
-      "apply": "https://one.google.com/ai-student",
-      "source": "https://one.google.com/offer/studentoffer8?hl=en-US",
-      "info": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
-      "action": "Verify with Google"
-    },
-    {
       "id": "copilot-pro",
       "logo": "github.png",
       "name": "GitHub Copilot Pro",
@@ -469,27 +448,6 @@ const catalog = {
       "action": "Start the cloud trial"
     },
     {
-      "id": "replit-pro",
-      "logo": "replit.png",
-      "name": "Replit Pro",
-      "type": "plan",
-      "roles": [
-        "founder"
-      ],
-      "benefit": "2 months free",
-      "access": "Business email verification",
-      "audience": "Founders and teams with an eligible company email",
-      "catch": "One offer per person. Personal email addresses don’t qualify.",
-      "detail": "Sign up between December 10 and December 31, 2026, with a work email on a domain Replit accepts. An address linked to a Replit account with an existing subscription is ineligible.",
-      "prepare": "Select Claim two free months and verify your work email. The offer closes December 31 at 11:59 p.m. Pacific. Confirm that you see the promotion before you continue.",
-      "billing": "The two months start when you verify your email. No credit card is required. Replit’s offer terms don’t specify renewal after the promotion. Check the workspace billing settings before adding a payment method.",
-      "deadline": "2026-12-31",
-      "deadlineZone": "America/Los_Angeles",
-      "apply": "https://replit.com/holiday-promo-2026",
-      "source": "https://replit.com/holiday-promo-2026",
-      "action": "Open the two-month offer"
-    },
-    {
       "id": "aws-activate",
       "logo": "aws.png",
       "name": "AWS Activate",
@@ -606,7 +564,7 @@ const catalog = {
       "action": "Open education benefits"
     }
   ],
-  "lastScan": "2026-12-31"
+  "lastScan": "2027-01-01"
 }
 
 if (typeof module !== 'undefined') module.exports = catalog

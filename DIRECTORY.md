@@ -1,6 +1,6 @@
 # AI Pass directory
 
-US offers · Last automated scan 2026-12-31 · Last full review of curated offers 2026-12-24. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
+US offers · Last automated scan 2027-01-01 · Last full review of curated offers 2026-12-24. [Use the interactive filters](https://shmidtqq65.github.io/ai-pass/).
 
 Scans check selected terms and may miss changes. This snapshot can include offers that expired after the scan. Confirm availability and price with the provider before signing up.
 
@@ -31,22 +31,6 @@ Have your project URL, your role, examples of reviews or releases, and a short e
 OpenAI advertises six months of Pro. Benefits and timing can vary. Check your award for the redemption deadline, included services and what happens to your current plan.
 
 [Apply with OpenAI](https://openai.com/form/codex-for-oss/) · [Official terms](https://developers.openai.com/community/codex-for-oss) · [Program details](https://developers.openai.com/codex/codex-for-oss-terms)
-
-## Google AI Pro
-
-**12 months free** · US college students age 18 or older · Student verification
-
-**Redeem by 2026-12-31.**
-
-Payment method required. Renews at the monthly price.
-
-Use a personal Google Account and verify current enrollment with SheerID. Google excludes family group members, supervised accounts and some third-party or bundled plans.
-
-Start with your personal account at Google One. Confirm the US 12-month trial and the renewal price before checkout. Redeem by December 31, 2026.
-
-Google requires a qualifying payment method. At the end of the offer you generally pay the standard monthly price unless you cancel.
-
-[Verify with Google](https://one.google.com/ai-student) · [Official terms](https://one.google.com/offer/studentoffer8?hl=en-US) · [Program details](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/)
 
 ## GitHub Copilot Pro
 
@@ -327,22 +311,6 @@ Use eligible infrastructure services. This credit cannot pay for the Gemini API 
 Without a paid upgrade, Google stops the projects when you use up $300 or reach 90 days. If you upgrade, you pay for uncovered usage and keep leftover credit only until the original expiration date.
 
 [Start the cloud trial](https://console.cloud.google.com/freetrial) · [Official terms](https://docs.cloud.google.com/free/docs/free-cloud-features)
-
-## Replit Pro
-
-**2 months free** · Founders and teams with an eligible company email · Business email verification
-
-**Redeem by 2026-12-31.**
-
-One offer per person. Personal email addresses don’t qualify.
-
-Sign up between December 10 and December 31, 2026, with a work email on a domain Replit accepts. An address linked to a Replit account with an existing subscription is ineligible.
-
-Select Claim two free months and verify your work email. The offer closes December 31 at 11:59 p.m. Pacific. Confirm that you see the promotion before you continue.
-
-The two months start when you verify your email. No credit card is required. Replit’s offer terms don’t specify renewal after the promotion. Check the workspace billing settings before adding a payment method.
-
-[Open the two-month offer](https://replit.com/holiday-promo-2026)
 
 ## AWS Activate
 
