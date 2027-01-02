@@ -564,7 +564,7 @@ const catalog = {
       "action": "Open education benefits"
     }
   ],
-  "lastScan": "2027-01-01"
+  "lastScan": "2027-01-02"
 }
 
 if (typeof module !== 'undefined') module.exports = catalog
